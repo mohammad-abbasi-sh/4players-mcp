@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="de">
+<head>
+	<meta charset="UTF-8"/><script type="text/javascript">(window.NREUM||(NREUM={})).init={"privacy":{"cookies_enabled":true},"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"]};(window.NREUM||(NREUM={})).loader_config={"licenseKey":"NRJS-6f8f19c8b1c1cd94453","applicationID":"755486204","browserID":"772373790"};;/*! For license information please see nr-loader-rum-1.324.1.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.1"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.1.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.1.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-zuv39xzZ8AH/HwpVrtkixvcBuOFo2ydcFzMtXjx+3Iwr5g++inX+6YDH7J/8fOCAtBetz8aDyaYCRkGy2nnG/w=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.1.PROD"]=self["webpackChunk:NRBA-1.324.1.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script>
+	<meta name="viewport" content="width=device-width, initial-scale=1"/>
+	<link rel="profile" href="https://gmpg.org/xfn/11"/>
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<script>
+			window.dataLayer = window.dataLayer || [];
+			window.dataLayer.push({"pageArticleID":"3443048","pageDescription":"Schr\u00f6dinger\\'s Call verspricht eine wirklich ber\u00fchrende Geschichte und h\u00e4lt das auch im Test. Aber nicht ohne Abstriche.","pageTitle":"Schr\u00f6dinger&#8217;s Call im Test: Dieses Spiel h\u00e4lt mich leider f\u00fcr dumm - 4P.de","pageAuthor":"Jonas H\u00f6ger","pageDefinition":"vna","pageContentType":"Artikel","pageCreated":"2026-12-11 15:05:20 +0000","pageRepublished":"","pageSource":"wordpress","pageSourcePublication":"4P.de","pageCanonical":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048","pagePublished":"2026-12-11 16:05:20","pagePublishedISO8601":"2026-12-11T16:05:20+01:00","pageModified":"2026-12-11 16:05:24","pageType":"Webpage","pageKeywords":"Schr\u00f6dinger\\'s, Call","pageLengthWords":"1501","characterLength":"9603","pageCategory":"test","pageCategory02":"","pageCategory03":"","distributedOriginalPostId":"","distributedOriginalBlogId":""})
+		  </script>
+	<!-- This site is optimized with the Yoast SEO Premium plugin v28.6 (Yoast SEO v28.6) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>Schrödinger’s Call im Test: Emotionale Story mit massivem Problem - 4P.de</title><link rel="preload" href="https://www.4p.de/wp-content/uploads/sites/13/2024/04/new-logo-2.png" as="image" imagesizes="200px" fetchpriority="high"><link rel="preload" href="https://www.4p.de/wp-content/uploads/sites/13/2025/10/jonashoeger-80x80.jpg" as="image" imagesrcset="https://www.4p.de/wp-content/uploads/sites/13/2025/10/jonashoeger-160x160.jpg 2x" fetchpriority="high"><link rel="preload" href="/wp-content/plugins/newspack-plugin/dist/fonts/InterVariable.a0e477f2.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/wp-content/plugins/fd-newspack-extension/public/assets/fonts/vrt/4players/Montserrat/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/wp-content/plugins/fd-newspack-extension/public/assets/fonts/vrt/4players/Exo2/exo2-regular-webfont.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/wp-content/plugins/fd-newspack-extension/public/assets/fonts/vrt/4players/Exo2/exo2-bold-webfont.woff2" as="font" type="font/woff2" crossorigin>
+	<meta name="description" content="Schrödinger&#039;s Call verspricht eine wirklich berührende Geschichte und hält das auch im Test. Aber nicht ohne Abstriche." />
+	<link rel="canonical" href="https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048" />
+	<link rel="next" href="https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048/2" />
+	<meta property="og:locale" content="de_DE" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Schrödinger&#039;s Call im Test: Dieses Spiel hält mich leider für dumm" />
+	<meta property="og:description" content="Lass mich doch mal selbst ein bisschen nachdenken!" />
+	<meta property="og:url" content="https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048" />
+	<meta property="og:site_name" content="4P.de" />
+	<meta property="article:publisher" content="https://www.facebook.com/4PSpielemagazin/" />
+	<meta property="article:published_time" content="2026-12-11T15:05:20Z" />
+	<meta property="article:modified_time" content="2026-12-11T15:05:24Z" />
+	<meta property="og:image" content="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg" />
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="1080" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Jonas Höger" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@4PSpielemagazin" />
+	<meta name="twitter:site" content="@4PSpielemagazin" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Jonas Höger" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="9 Minuten" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"NewsArticle","@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#article","isPartOf":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048"},"author":[{"@id":"https:\/\/www.4p.de\/#\/schema\/person\/3d86e428ae7022e16f7b8bfc5997c085"}],"headline":"Schrödinger&#8217;s Call im Test: Dieses Spiel hält mich leider für dumm","datePublished":"2026-12-11T15:05:20Z","dateModified":"2026-12-11T15:05:24Z","mainEntityOfPage":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048"},"wordCount":1520,"commentCount":0,"publisher":{"@id":"https:\/\/www.4p.de\/#organization"},"image":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#primaryimage"},"thumbnailUrl":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2026\/12\/schroedingers-call-test-aufmacher.jpg","keywords":["Adventure","PC-CDROM","Switch"],"articleSection":["Tests"],"inLanguage":"de","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#respond"]}],"copyrightYear":"2026","copyrightHolder":{"@id":"https:\/\/www.4p.de\/#organization"}},{"@type":"WebPage","@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048","url":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048","name":"Schrödinger’s Call im Test: Emotionale Story mit massivem Problem","isPartOf":{"@id":"https:\/\/www.4p.de\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#primaryimage"},"image":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#primaryimage"},"thumbnailUrl":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2026\/12\/schroedingers-call-test-aufmacher.jpg","datePublished":"2026-12-11T15:05:20Z","dateModified":"2026-12-11T15:05:24Z","description":"Schrödinger's Call verspricht eine wirklich berührende Geschichte und hält das auch im Test. Aber nicht ohne Abstriche.","breadcrumb":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#breadcrumb"},"inLanguage":"de","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048"]}],"video":[{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#fd-video-3442734"}]},{"@type":"ImageObject","inLanguage":"de","@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#primaryimage","url":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2026\/12\/schroedingers-call-test-aufmacher.jpg","contentUrl":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2026\/12\/schroedingers-call-test-aufmacher.jpg","width":1920,"height":1080,"caption":"Schrödinger's Call betört im Test mit einer berührenden Geschichte. Aber reicht das?"},{"@type":"BreadcrumbList","@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"4p.de","item":"https:\/\/www.4p.de\/"},{"@type":"ListItem","position":2,"name":"Tests"}]},{"@type":"WebSite","@id":"https:\/\/www.4p.de\/#website","url":"https:\/\/www.4p.de\/","name":"4P - Das Spielemagazin","description":"News, Videos und Spieletests für PC, PS4, Xbox One, Switch, VR &amp; Handhelds auf 4P.de","publisher":{"@id":"https:\/\/www.4p.de\/#organization"},"alternateName":"4P","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.4p.de\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"de"},{"@type":["Organization","NewsMediaOrganization"],"@id":"https:\/\/www.4p.de\/#organization","name":"FUNKE Digital GmbH","alternateName":"4P","url":"https:\/\/www.4p.de\/","logo":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#local-main-organization-logo"},"image":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#local-main-organization-logo"},"sameAs":["https:\/\/www.facebook.com\/4PSpielemagazin\/","https:\/\/x.com\/4PSpielemagazin","https:\/\/www.wikidata.org\/wiki\/Q238171","https:\/\/de.wikipedia.org\/wiki\/4P_(Onlinemagazin)","https:\/\/www.tiktok.com\/@4p_games","https:\/\/www.instagram.com\/4p_de\/?hl=de","https:\/\/www.youtube.com\/@4P-TV","https:\/\/en.wikipedia.org\/wiki\/4Players","https:\/\/www.google.com\/search?kgmid=\/g\/1231fwzc"],"description":"4P berichtet über aktuelle Gaming News, Spieletests, Vorschauen und Hardware für PC, PS5, Xbox, Switch und VR und vieles mehr.","legalName":"FUNKE Digital GmbH","foundingDate":"2000-08-01","numberOfEmployees":{"@type":"QuantitativeValue","minValue":"11","maxValue":"50"},"publishingPrinciples":"https:\/\/www.4p.de\/impressum","ownershipFundingInfo":"https:\/\/www.4p.de\/impressum","address":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#local-main-place-address"},"telephone":[],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"17:00"}],"email":"4p@funkemedien.de"},{"@type":"PostalAddress","@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#local-main-place-address","streetAddress":"FUNKE Digital GmbH, Friedrichstrasse 70","addressLocality":"Berlin","postalCode":"10117","addressRegion":"Berlin","addressCountry":"DE"},{"@type":"ImageObject","inLanguage":"de","@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#local-main-organization-logo","url":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2025\/05\/4p-spielemagazin-logo.jpg","contentUrl":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2025\/05\/4p-spielemagazin-logo.jpg","width":1000,"height":1000,"caption":"FUNKE Digital GmbH"},{"@type":"VideoObject","name":"DAS waren unsere TOP 10 Spiele des Jahres 2026!","description":"Das Jahr geht zu Ende und es wird wieder Zeit, mit euch zu teilen, welche unsere Lieblingsspiele des Jahres waren.\r\n\r\nWas sind eure TOP 10?","thumbnailUrl":"https:\/\/cdn.target-video.com\/live\/partners\/32505\/snapshot\/2929355_sd_6b16b783a989e_1796650883.jpg","contentUrl":"https:\/\/cdn.target-video.com\/live\/partners\/32505\/fhd\/2929355.mp4","duration":"PT32M23S","uploadDate":"2026-12-10T07:23:15+01:00","url":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048","@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048#fd-video-3442734","isPartOf":{"@id":"https:\/\/www.4p.de\/test\/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm\/3443048"}},{"@type":"Person","@id":"https:\/\/www.4p.de\/#\/schema\/person\/3d86e428ae7022e16f7b8bfc5997c085","name":"Jonas Höger","image":{"@type":"ImageObject","inLanguage":"de","@id":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2025\/10\/jonashoeger-96x96.jpg639fcfd97bc79c35d59ac1f7cb3b6b3a","url":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2025\/10\/jonashoeger-96x96.jpg","contentUrl":"https:\/\/www.4p.de\/wp-content\/uploads\/sites\/13\/2025\/10\/jonashoeger-96x96.jpg","caption":"Jonas Höger"},"description":"Während seines Bachelors (Deutsche &amp; Englische Literaturwissenschaft) waren Games für Jonas noch ein reines Hobby, doch innerhalb seines Masters (Professionelles Schreiben) begann er dann, die digitalen Telespiele auch beruflich auseinanderzunehmen. Seitdem brachte er bei unterschiedlichen Videospiel-Magazinen Buchstaben, Zeilen, ja ganze Absätze unter und ist schließlich bei 4P gelandet. Hier verbreitet er sein viel zu ausgeprägtes Pokémon-Fachwissen, schwärmt von überlangen japanischen Rollenspielen und schwingt in Diskussionen über einen Schwierigkeitsgrad in From Software-Titeln den verbalen Zweihänder.","url":"https:\/\/www.4p.de\/author\/jonashoeger"}]}</script>
+	<meta name="geo.placename" content="Berlin" />
+	<meta name="geo.region" content="Germany" />
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel='preconnect' href='https://spark.cloud.funkedigital.de' >
+<link rel='preconnect' href='https://cdn.consentmanager.net' >
+<link rel='preconnect' href='https://sol.4p.de' >
+<link rel='dns-prefetch' href='//spark.cloud.funkedigital.de'>
+<link rel='dns-prefetch' href='//cdn.consentmanager.net'>
+<link rel='dns-prefetch' href='//sol.4p.de'>
+<link rel='dns-prefetch' href='//cdn.parsely.com' />
+<link rel="alternate" type="application/rss+xml" title="4P.de &raquo; Feed" href="https://www.4p.de/feed" />
+<link rel="alternate" type="application/rss+xml" title="4P.de &raquo; Kommentar-Feed" href="https://www.4p.de/comments/feed" />
+<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+					'https://sol.4p.de/nnamdnas.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-WBDMJLH');</script>
+		<!-- End Google Tag Manager --><link rel="alternate" type="application/rss+xml" title="4P.de &raquo; Kommentar-Feed zu Schrödinger&#8217;s Call im Test: Dieses Spiel hält mich leider für dumm" href="https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048/feed" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.4p.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.4p.de%2Ftest%2Fschroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm%2F3443048" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.4p.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.4p.de%2Ftest%2Fschroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm%2F3443048&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}</style>
+<style id="wp-block-library-inline-css">:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*=";border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*=";border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*=";border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*=";border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*=";border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*=";border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*=";border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*=";border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*=";border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*=";border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}</style>
+<style id="wp-block-heading-inline-css">h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}</style>
+<style id="wp-block-image-inline-css">.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:rgba(90,90,90,.25);border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto rgba(90,90,90,.25);outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:rgba(90,90,90,.25);border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}</style>
+<style id="wp-block-image-theme-inline-css">:root :where(.wp-block-image figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme :root :where(.wp-block-image figcaption){color:hsla(0,0%,100%,.65)}.wp-block-image{margin:0 0 1em}</style>
+<style id="wp-block-paragraph-inline-css">.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}</style>
+<style id="wp-block-columns-inline-css">.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:1.25em 2.375em}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:break-word}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}</style>
+
+<style id="classic-theme-styles-inline-css">.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}</style>
+
+<link rel='stylesheet' id='all-css-8' href='https://www.4p.de/_static/??-eJzTLy/QTc7PK0nNK9EvyClNz8wr1s9LLS8uSEzO1k3KyU/OLtZPySwu0Qez44tLKnNSi/WSi4t19PHphAhAdMIFSzNBGu1zbVPNTSxMDYxMjZNNkgCZRi/4' type='text/css' media='all' />
+<style id="global-styles-inline-css">:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #FFFFFF;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--primary: #ea1c2f;--wp--preset--color--primary-variation: #c20007;--wp--preset--color--secondary: #ea1c2f;--wp--preset--color--secondary-variation: #c20007;--wp--preset--color--dark-gray: #111111;--wp--preset--color--medium-gray: #767676;--wp--preset--color--light-gray: #EEEEEE;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--gradient--grad-1: linear-gradient( 135deg,rgb( 234,28,47) 0%,rgb( 194,0,7) 100% );--wp--preset--gradient--grad-2: linear-gradient( 135deg,rgb( 234,28,47) 0%,rgb( 194,0,7) 100% );--wp--preset--gradient--grad-3: linear-gradient( 135deg,rgb( 17,17,17 ) 0%,rgb( 85,85,85 ) 100% );--wp--preset--gradient--grad-4: linear-gradient( 135deg,rgb( 68,68,68 ) 0%,rgb( 136,136,136 ) 100% );--wp--preset--gradient--grad-5: linear-gradient( 135deg,rgb( 119,119,119 ) 0%,rgb( 221,221,221 ) 100% );--wp--preset--gradient--grad-6: linear-gradient( 135deg,rgb( 221,221,221 ) 0%,rgb( 255,255,255 ) 100% );--wp--preset--font-size--small: 16px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--normal: 20px;--wp--preset--font-size--huge: 44px;--wp--preset--font-family--newspack-header: var(--newspack-theme-font-heading,"exo_2regular","Consolas","Courier New","Courier",monospace);--wp--preset--font-family--newspack-body: var(--newspack-theme-font-body,"Montserrat","Consolas","Courier New","Courier",monospace);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0,0,0,0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0,0,0,0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0,0,0,0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255,255,255),6px 6px rgb(0,0,0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0,0,0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body){margin: 0;}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*,div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*,div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button,.wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-color{color: var(--wp--preset--color--primary) !important;}.has-primary-variation-color{color: var(--wp--preset--color--primary-variation) !important;}.has-secondary-color{color: var(--wp--preset--color--secondary) !important;}.has-secondary-variation-color{color: var(--wp--preset--color--secondary-variation) !important;}.has-dark-gray-color{color: var(--wp--preset--color--dark-gray) !important;}.has-medium-gray-color{color: var(--wp--preset--color--medium-gray) !important;}.has-light-gray-color{color: var(--wp--preset--color--light-gray) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-background-color{background-color: var(--wp--preset--color--primary) !important;}.has-primary-variation-background-color{background-color: var(--wp--preset--color--primary-variation) !important;}.has-secondary-background-color{background-color: var(--wp--preset--color--secondary) !important;}.has-secondary-variation-background-color{background-color: var(--wp--preset--color--secondary-variation) !important;}.has-dark-gray-background-color{background-color: var(--wp--preset--color--dark-gray) !important;}.has-medium-gray-background-color{background-color: var(--wp--preset--color--medium-gray) !important;}.has-light-gray-background-color{background-color: var(--wp--preset--color--light-gray) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-border-color{border-color: var(--wp--preset--color--primary) !important;}.has-primary-variation-border-color{border-color: var(--wp--preset--color--primary-variation) !important;}.has-secondary-border-color{border-color: var(--wp--preset--color--secondary) !important;}.has-secondary-variation-border-color{border-color: var(--wp--preset--color--secondary-variation) !important;}.has-dark-gray-border-color{border-color: var(--wp--preset--color--dark-gray) !important;}.has-medium-gray-border-color{border-color: var(--wp--preset--color--medium-gray) !important;}.has-light-gray-border-color{border-color: var(--wp--preset--color--light-gray) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-grad-1-gradient-background{background: var(--wp--preset--gradient--grad-1) !important;}.has-grad-2-gradient-background{background: var(--wp--preset--gradient--grad-2) !important;}.has-grad-3-gradient-background{background: var(--wp--preset--gradient--grad-3) !important;}.has-grad-4-gradient-background{background: var(--wp--preset--gradient--grad-4) !important;}.has-grad-5-gradient-background{background: var(--wp--preset--gradient--grad-5) !important;}.has-grad-6-gradient-background{background: var(--wp--preset--gradient--grad-6) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-normal-font-size{font-size: var(--wp--preset--font-size--normal) !important;}.has-huge-font-size{font-size: var(--wp--preset--font-size--huge) !important;}.has-newspack-header-font-family{font-family: var(--wp--preset--font-family--newspack-header) !important;}.has-newspack-body-font-family{font-family: var(--wp--preset--font-family--newspack-body) !important;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}</style>
+
+<link rel='stylesheet' id='all-css-10' href='https://www.4p.de/_static/??-eJytUu1uwyAMfKFRpi2q1B/THmUyxCUoBJDtNO3bjyRVv9ZF67YfSMi+O+Pj9JCVjzb0NbK2zLr2LFoa7FCXkndRSWox8qrzcVUAT/ouw6Yup4hRWLMcAl7BbYpSWjqH3vnIOuLAGWyr5sJJoUtlzkMkQqiRFPTSPDptAikHgsqENLZBBOnRF6TiFSm25HPZ3SYitOKXFtnWqsoBDkiscpON0Vd2TiU1ujG6uaSCthGHoRaCyNCOUzGexYAZZdacv2RBakCSPrq75HP7B86k3OdjJHYehy+MKVkXhBakAfIRv3njLX5O5oS9qHLJHidadOsExn1pcTFL594Eby93dSEZCH+W2ZGM5190qo9jWM63X7ok4FQAg2HRp52vMd38/1QbSe/d27Z6ed5sXtd2bapP2v6d7Q==' type='text/css' media='all' />
+<link rel='stylesheet' id='print-css-10' href='https://www.4p.de/wp-content/themes/newspack-theme/styles/print.css?m=d8809cff01d7g' type='text/css' media='print' />
+<script type="pmdelayedscript" src="https://www.4p.de/_static/??-eJzTLy/QzcxLzilNSS3WzwKiwtLUokoopZebmaeXVayjj0+Rbm5melFiSSpUsX2ubVqaialRqpGxQZKRWRYA+t0jQw==" data-perfmatters-type="text/javascript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script><link rel="https://api.w.org/" href="https://www.4p.de/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.4p.de/wp-json/wp/v2/posts/3443048" /><link rel='shortlink' href='https://www.4p.de/?p=3443048' />
+		<!-- Custom Logo: hide header text -->
+		<style id="custom-logo-css">.site-title{position: absolute;clip-path: inset(50%);}</style>
+		<meta property="article:section" content="Tests" /><meta name="parsely-title" content="Schrödinger&#8217;s Call im Test: Dieses Spiel hält mich leider für dumm" />
+<meta name="parsely-link" content="http://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048" />
+<meta name="parsely-type" content="post" />
+<meta name="parsely-image-url" content="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?w=150&amp;h=150&amp;crop=1" />
+<meta name="parsely-pub-date" content="2026-12-11T15:05:20Z" />
+<meta name="parsely-section" content="Tests" />
+<meta name="parsely-tags" content="adventure,pc-cdrom,switch" />
+<meta name="parsely-author" content="Jonas Höger" />
+
+	<style type="text/css" id="custom-theme-colors-katharine">.h-sb .middle-header-contain{background-color: #194b6b;}.h-sb .top-header-contain{background-color: #0f4161;border-bottom-color: #0a3c5c;}.h-sb .site-header,.h-sb .site-title,.h-sb .site-title a:link,.h-sb .site-title a:visited,.h-sb .site-description,.h-sb.h-sh .site-header .nav1 .main-menu > li,.h-sb.h-sh .site-header .nav1 ul.main-menu > li > a,.h-sb.h-sh .site-header .nav1 ul.main-menu > li > a:hover,.h-sb .top-header-contain,.h-sb .middle-header-contain{color: white;}.mobile-sidebar div.wpnbha .article-section-title::before,.mobile-sidebar .accent-header::before{background-color: #002d4d;}.footer-branding .wrapper{border-bottom-color: #003b5c;}.site-footer div.wpnbha .article-section-title::before,.site-footer .accent-header::before{background-color: #003b5c;}</style>
+	
+	<style type="text/css" id="custom-theme-fonts-katharine"></style>
+
+	
+	<style type="text/css" id="custom-theme-colors">:root{--newspack-theme-color-primary: #ea1c2f;--newspack-theme-color-primary-variation: #cc0011;--newspack-theme-color-secondary: #ea1c2f !important;--newspack-theme-color-secondary-variation: #c20007;--newspack-theme-color-primary-darken-5: #e5172a;--newspack-theme-color-primary-darken-10: #e01225;--newspack-theme-color-primary-against-white: #ea1c2f;--newspack-theme-color-secondary-against-white: #ea1c2f;--newspack-theme-color-primary-variation-against-white: #cc0011;--newspack-theme-color-secondary-variation-against-white: #c20007;--newspack-theme-color-against-primary: white;--newspack-theme-color-against-secondary: white;}input[type="checkbox"]::before{background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath d='M16.7 7.1l-6.3 8.5-3.3-2.5-.9 1.2 4.5 3.4L17.9 8z' fill='white'%3E%3C/path%3E%3C/svg%3E");}.mobile-sidebar{background: #194b6b;}.mobile-sidebar,.mobile-sidebar button:hover,.mobile-sidebar a,.mobile-sidebar a:visited,.mobile-sidebar .nav1 .sub-menu > li > a,.mobile-sidebar .nav1 ul.main-menu > li > a,.mobile-sidebar .nav3 a{color: white;}.h-sb .bottom-header-contain{background: #194b6b;}.h-sb .bottom-header-contain .nav1 .main-menu > li,.h-sb .bottom-header-contain .nav1 .main-menu > li > a,.h-sb .bottom-header-contain #search-toggle{color: white;}.site-footer{background: #094f70;}.site-footer,.site-footer a,.site-footer a:hover,.site-footer .widget-title,.site-footer .widgettitle,.site-info{color: white;}.site-footer a:hover,.site-footer .widget a:hover{opacity: 0.7;}.site-info .widget-area .wrapper,.site-info .site-info-contain:first-child{border-top-color: #003b5c;}</style>
+		<style type="text/css" id="newspack-theme-colors-variables">:root{--newspack-primary-color: #ea1c2f;--newspack-secondary-color: #ea1c2f;--newspack-cta-color: #dd3333;--newspack-header-color: #194b6b;--newspack-primary-menu-color: #194b6b;--newspack-footer-color: #094f70;--newspack-primary-contrast-color: white;--newspack-secondary-contrast-color: white;--newspack-cta-contrast-color: white;--newspack-header-contrast-color: white;--newspack-primary-menu-contrast-color: white;--newspack-footer-contrast-color: white;}</style>
+	
+	<style type="text/css" id="custom-theme-fonts">:root{--newspack-theme-font-heading: "exo_2regular","Consolas","Courier New","Courier",monospace;}:root{--newspack-theme-font-body: "Montserrat","Consolas","Courier New","Courier",monospace;}</style>
+
+		<style>.sponsor-label .flag,amp-script .sponsor-label .flag{background: #aa000a;color: white;}</style>
+		<style>.tag-labels .tag-label.flag,amp-script .tag-labels .tag-label.flag,.wpnbha .tag-labels a.flag,.wpnbpc .tag-labels a.flag,.featured-image-behind .tag-labels a.flag{background: #FED850;color: black;}</style>
+			<script>
+			window.dataLayer = window.dataLayer || [];
+			window.dataLayer.push({
+				'event': 'page_js_loaded',
+				'properties': {
+					'page_load_time_ms': new Date().getTime()
+				}
+			});
+		</script>
+		<script async src="https://spark.cloud.funkedigital.de/spark2.js"></script>
+		<script>
+			var Spark = Spark || {cmd: []};
+		</script>
+		<script>
+			Spark.cmd.push(function () {
+				Spark.init({
+					cmp: '7f96a89471f3c',
+					cmpParams: {
+						cmp_imprinturl: 'https://www.4p.de/impressum',
+						cmp_privacyurl: 'https://www.4p.de/datenschutz',
+						cmp_logo: 'https://www.4p.de/wp-content/uploads/sites/13/2024/03/cropped-4p_transparent_whitespace.png'
+					},
+					permutiveTax: {
+						sectionL1: "test",
+						sectionL2: "",
+						sectionL3: "",
+						article: {
+							articleID: '3443048',
+							contentType: "",
+							sourcePublication: "4players",
+							title: "Schrödinger&#8217;s Call im Test: Dieses Spiel hält mich leider für dumm",
+							PublishedDate: "2026-12-11T16:05:20+01:00"
+						}
+					},
+										adslots: [
+												{
+							name: 'sb1',
+							id: 'sb1',
+							sizes: [[728, 90], [800, 250], [970, 250], [970, 170], [970, 90], [700, 90], [1280, 90]],
+							targetings: {
+								pos: 'sb1'
+							}
+						},
+								{
+					name: 'sky1',
+					id: 'sky1',
+					sizes: [[120, 600], [160, 600], [200, 600], [300, 600], [500, 1000], [300, 1050]],
+					targetings: {
+						pos: 'sky1'
+					},
+					sizeMapping: [[[1600, 600], [[120, 600], [160, 600], [200, 600], [300, 600], [500, 1000], [300, 1050]]], [[0, 0], []]]
+				},
+								{
+					name: 'skyl',
+					id: 'skyl',
+					sizes: [[120, 600], [160, 600], [200, 600], [300, 600], [300, 1050]],
+					targetings: {
+						pos: 'skyl'
+					},
+					sizeMapping: [[[1600, 600], [[120, 600], [160, 600], [200, 600], [300, 600], [300, 1050]]], [[0, 0], []]]
+				},
+												{
+					name: 'mr1',
+					id: 'mr1',
+					sizes: [300, 250],
+					targetings: {
+						pos: 'mr1'
+					}
+				},
+								{
+					name: 'mr2',
+					id: 'mr2',
+					sizes: [[300, 250], [300, 600]],
+					targetings: {
+						pos: 'mr2'
+					}
+				},
+									],
+										siteName: 'sta_4players',
+					zoneName: 'tests',
+					targetings: {
+						environment: 'sta',
+						country: 'US',
+						artikeltyp: 'news',
+						loktitel: '4players',
+						lokverz1: 'test',
+						lokverz2: '',
+						lokverz3: '',
+						lokseite: '',
+						lokstadt: '',
+						loknewsid: '3443048',
+						keyword: ["Adventure","PC-CDROM","Switch"]					}
+				})
+			});
+			Spark.cmd.push(function () {
+				Spark.start();
+			});
+			Spark.cmd.push(function () {
+				Spark.addEventListener('slotRenderEnded', function (event) {
+					var slotsWithoutAdMarker = ['sky1', 'skyl', 'sb1', 'outofpage', 'anchor1'];
+					var unitsWithoutAdMarker = ['oop1', 'outstream_fallback'];
+					var unitsWithoutAdMarkerPattern = new RegExp(unitsWithoutAdMarker.join('|'));
+					var slotId = event.slot.getSlotElementId();
+					var adUnitPath = event.slot.getAdUnitPath();
+					if (!event.isEmpty && slotsWithoutAdMarker.indexOf(slotId) === -1 && !unitsWithoutAdMarkerPattern.test(adUnitPath)) {
+						var element = document.getElementById(slotId);
+						if (element) {
+							element.classList.add('has-ad');
+						}
+					}
+				});
+			});
+		</script>
+		                    <script
+                      type="text/plain"
+                      data-cmp-src="https://static.cleverpush.com/channel/loader/QRzNBm6zqfGQJhTv8.js?ver=1.9.8"
+                      class="cmplazyload"
+                      data-cmp-vendor="1139"
+                      async
+                    ></script>
+                    <link rel="icon" href="https://www.4p.de/wp-content/uploads/sites/13/2024/03/cropped-4p_transparent_whitespace.png?w=32" sizes="32x32" />
+<link rel="icon" href="https://www.4p.de/wp-content/uploads/sites/13/2024/03/cropped-4p_transparent_whitespace.png?w=192" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.4p.de/wp-content/uploads/sites/13/2024/03/cropped-4p_transparent_whitespace.png?w=180" />
+<meta name="msapplication-TileImage" content="https://www.4p.de/wp-content/uploads/sites/13/2024/03/cropped-4p_transparent_whitespace.png?w=270" />
+<style id="wp-custom-css">.header-featured-video-wrapper figure.post-thumbnail{background:#fff;z-index:111;}.header-featured-video-wrapper .fd-video-deferred{background:#fff;z-index:111;}.fd-video-inline .fd-video-deferred{display: block;background: #194b6b;color: #ffff;}.fd-video-inline .fd-video-title,.fd-video-inline .fd-video-description{color:#fff;}.fd-has-video-autoplay:after{padding: 0px 0 5px 5px;font-size: 28px;}@media only screen and (max-width: 600px){.header-featured-video-wrapper{margin-bottom: 20% !important;}.fd-has-video-autoplay:after{padding: 2px 0px 5px 5px;}}@media screen and (max-width: 599px) and (prefers-color-scheme: dark){.h-sb .middle-header-contain{background-color: #194b6b !important;}.single .post-thumbnail figcaption{background-color: #dedede;}}</style>
+<style id="core-block-supports-inline-css">.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}</style>
+
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-3443048 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-newspack-theme wp-child-theme-newspack-katharine singular hide-homepage-title hide-site-tagline h-nsub h-sb h-cl h-dh h-stk has-tertiary-menu no-sidebar cat-test primary-cat-test has-featured-image single-featured-image-default has-large-featured-image newspack--font-loading" data-amp-auto-lightbox-disable>
+<!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://sol.4p.de/ns.html?id=GTM-WBDMJLH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) --><script type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">jQuery(document).ready(function(){var vgwort_image=new Image();vgwort_image.src="https://waz.met.vgwort.de/na/vgzm.1020093-wp13-3443048";});</script>	<aside id="mobile-sidebar-fallback" class="mobile-sidebar">
+		<button class="mobile-menu-toggle">
+			<svg class="svg-icon" width="20" height="20" aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" /><path d="M0 0h24v24H0z" fill="none" /></svg>			Schließen		</button>
+
+					<nav class="tertiary-menu nav3" aria-label="Tertiäres Menü" toolbar-target="tertiary-nav-contain" toolbar="(min-width: 767px)">
+				<ul id="menu-login" class="menu"><li id="menu-item-3127002" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3127002 "><a target="_blank" href="https://funke-login.4players.de/4players.php/login/?callback=https://forum.4pforen.4players.de/">Login / Registrieren</a></li>
+</ul>			</nav>
+		
+<form role="search" method="get" class="search-form" action="https://www.4p.de/">
+	<label for="search-form-1">
+		<span class="screen-reader-text">Suche nach:</span>
+	</label>
+	<input type="search" id="search-form-1" class="search-field" placeholder="Suche &hellip;" value="" name="s" />
+	<button type="submit" class="search-submit">
+		<svg class="svg-icon" width="28" height="28" aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" /><path d="M0 0h24v24H0z" fill="none" /></svg>		<span class="screen-reader-text">
+			Suche		</span>
+	</button>
+</form>
+		<nav class="main-navigation nav1 dd-menu" aria-label="Hauptmenü" toolbar-target="site-navigation" toolbar="(min-width: 767px)">
+			<ul id="menu-primary" class="main-menu"><li id="menu-item-3396965" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396965 news"><a href="https://www.4p.de/news">News</a></li>
+<li id="menu-item-3396966" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-3396966 test"><a href="https://www.4p.de/test">Tests</a></li>
+<li id="menu-item-3396969" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396969 spiele"><a href="https://www.4p.de/spiele">Spiele</a>
+<ul class="sub-menu">
+	<li id="menu-item-3396994" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396994 pc_cdrom"><a href="https://www.4p.de/thema/pc_cdrom">PC</a></li>
+	<li id="menu-item-3396995" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396995 playstation5"><a href="https://www.4p.de/thema/playstation5">PlayStation 5</a></li>
+	<li id="menu-item-3396996" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396996 xboxseriesx"><a href="https://www.4p.de/thema/xboxseriesx">Xbox Series X | S</a></li>
+	<li id="menu-item-3396997" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396997 nintendo-switch-2"><a href="https://www.4p.de/thema/nintendo-switch-2">Nintendo Switch 2</a></li>
+	<li id="menu-item-3396999" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396999 3117078"><a href="https://www.4p.de/spiele/releasekalender-neue-spiele-2024/3117078">Neue Releases</a></li>
+</ul>
+</li>
+<li id="menu-item-3396970" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396970 genre"><a href="https://www.4p.de/genre">Genre</a>
+<ul class="sub-menu">
+	<li id="menu-item-3396975" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396975 adventure"><a href="https://www.4p.de/thema/adventure">Adventure</a></li>
+	<li id="menu-item-3396978" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396978 action_adventure"><a href="https://www.4p.de/thema/action_adventure">Action-Adventure</a></li>
+	<li id="menu-item-3396979" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396979 pruegeln_kaempfen"><a href="https://www.4p.de/thema/pruegeln_kaempfen">Fighting Games</a></li>
+	<li id="menu-item-3396980" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396980 plattformer"><a href="https://www.4p.de/thema/plattformer">Plattformer</a></li>
+	<li id="menu-item-3396981" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396981 rennspiel"><a href="https://www.4p.de/thema/rennspiel">Rennspiele</a></li>
+	<li id="menu-item-3396982" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396982 rollenspiel"><a href="https://www.4p.de/thema/rollenspiel">Rollenspiel</a></li>
+	<li id="menu-item-3396983" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396983 shooter"><a href="https://www.4p.de/thema/shooter">Shooter</a></li>
+	<li id="menu-item-3396984" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396984 simulation"><a href="https://www.4p.de/thema/simulation">Simulation</a></li>
+	<li id="menu-item-3396985" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396985 taktik_strategie"><a href="https://www.4p.de/thema/taktik_strategie">Strategie</a></li>
+	<li id="menu-item-3396986" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396986 survival_crafting"><a href="https://www.4p.de/thema/survival_crafting">Survival</a></li>
+</ul>
+</li>
+<li id="menu-item-3396971" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396971 topliste"><a href="https://www.4p.de/topliste">Toplisten</a></li>
+<li id="menu-item-3396972" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396972 specials"><a href="https://www.4p.de/specials">Specials</a>
+<ul class="sub-menu">
+	<li id="menu-item-3396987" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396987 kolumne"><a href="https://www.4p.de/specials/kolumne">Kolumnen</a></li>
+	<li id="menu-item-3396988" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396988 podcast"><a href="https://www.4p.de/specials/podcast">Podcast</a></li>
+	<li id="menu-item-3396989" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396989 vorschau"><a href="https://www.4p.de/specials/vorschau">Vorschau</a></li>
+</ul>
+</li>
+<li id="menu-item-3396973" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396973 tipps"><a href="https://www.4p.de/tipps">Tipps &amp; Tricks</a>
+<ul class="sub-menu">
+	<li id="menu-item-3396991" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396991 deals"><a href="https://www.4p.de/tipps/deals">Deals</a></li>
+	<li id="menu-item-3396992" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396992 guides"><a href="https://www.4p.de/tipps/guides">Guides</a></li>
+</ul>
+</li>
+<li id="menu-item-3396974" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396974 gta-6-kommt-und-ihr-seid-live-dabei"><a href="https://www.4p.de/gta-6-kommt-und-ihr-seid-live-dabei">GTA 6</a></li>
+<li id="menu-item-3434849" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3434849 4p-chatbot"><a href="https://www.4p.de/4p-chatbot">Chatbot</a></li>
+</ul>		</nav>
+			<nav class="social-navigation" aria-label="Social Media Menü" toolbar="(min-width: 767px)" toolbar-target="social-nav-contain">
+		<ul id="menu-social-menu" class="social-links-menu"><li id="menu-item-3384951" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3384951 @4p_games"><a target="_blank" href="https://www.tiktok.com/@4p_games"><span class="screen-reader-text">tiktok</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.3,10.1c-0.2,0-0.3,0-0.5,0c-1.8,0-3.4-0.9-4.4-2.4c0,3.7,0,7.9,0,8c0,3.3-2.6,5.9-5.9,5.9s-5.9-2.6-5.9-5.9s2.6-5.9,5.9-5.9c0.1,0,0.2,0,0.4,0v2.9c-0.1,0-0.2,0-0.4,0c-1.7,0-3,1.4-3,3s1.4,3,3,3s3.1-1.3,3.1-3c0-0.1,0-13.6,0-13.6h2.8c0.3,2.5,2.3,4.5,4.8,4.6V10.1z" /></svg></a></li>
+<li id="menu-item-3105220" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105220 "><a target="_blank" href="https://www.facebook.com/4PSpielemagazin/"><span class="screen-reader-text">Facebok</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12c0-5.5-4.5-10-10-10z"></path></svg></a></li>
+<li id="menu-item-3105221" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105221 "><a target="_blank" href="https://www.instagram.com/4p_de/"><span class="screen-reader-text">Instagram</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12,4.622c2.403,0,2.688,0.009,3.637,0.052c0.877,0.04,1.354,0.187,1.671,0.31c0.42,0.163,0.72,0.358,1.035,0.673 c0.315,0.315,0.51,0.615,0.673,1.035c0.123,0.317,0.27,0.794,0.31,1.671c0.043,0.949,0.052,1.234,0.052,3.637 s-0.009,2.688-0.052,3.637c-0.04,0.877-0.187,1.354-0.31,1.671c-0.163,0.42-0.358,0.72-0.673,1.035 c-0.315,0.315-0.615,0.51-1.035,0.673c-0.317,0.123-0.794,0.27-1.671,0.31c-0.949,0.043-1.233,0.052-3.637,0.052 s-2.688-0.009-3.637-0.052c-0.877-0.04-1.354-0.187-1.671-0.31c-0.42-0.163-0.72-0.358-1.035-0.673 c-0.315-0.315-0.51-0.615-0.673-1.035c-0.123-0.317-0.27-0.794-0.31-1.671C4.631,14.688,4.622,14.403,4.622,12 s0.009-2.688,0.052-3.637c0.04-0.877,0.187-1.354,0.31-1.671c0.163-0.42,0.358-0.72,0.673-1.035 c0.315-0.315,0.615-0.51,1.035-0.673c0.317-0.123,0.794-0.27,1.671-0.31C9.312,4.631,9.597,4.622,12,4.622 M12,3 C9.556,3,9.249,3.01,8.289,3.054C7.331,3.098,6.677,3.25,6.105,3.472C5.513,3.702,5.011,4.01,4.511,4.511 c-0.5,0.5-0.808,1.002-1.038,1.594C3.25,6.677,3.098,7.331,3.054,8.289C3.01,9.249,3,9.556,3,12c0,2.444,0.01,2.751,0.054,3.711 c0.044,0.958,0.196,1.612,0.418,2.185c0.23,0.592,0.538,1.094,1.038,1.594c0.5,0.5,1.002,0.808,1.594,1.038 c0.572,0.222,1.227,0.375,2.185,0.418C9.249,20.99,9.556,21,12,21s2.751-0.01,3.711-0.054c0.958-0.044,1.612-0.196,2.185-0.418 c0.592-0.23,1.094-0.538,1.594-1.038c0.5-0.5,0.808-1.002,1.038-1.594c0.222-0.572,0.375-1.227,0.418-2.185 C20.99,14.751,21,14.444,21,12s-0.01-2.751-0.054-3.711c-0.044-0.958-0.196-1.612-0.418-2.185c-0.23-0.592-0.538-1.094-1.038-1.594 c-0.5-0.5-1.002-0.808-1.594-1.038c-0.572-0.222-1.227-0.375-2.185-0.418C14.751,3.01,14.444,3,12,3L12,3z M12,7.378 c-2.552,0-4.622,2.069-4.622,4.622S9.448,16.622,12,16.622s4.622-2.069,4.622-4.622S14.552,7.378,12,7.378z M12,15 c-1.657,0-3-1.343-3-3s1.343-3,3-3s3,1.343,3,3S13.657,15,12,15z M16.804,6.116c-0.596,0-1.08,0.484-1.08,1.08 s0.484,1.08,1.08,1.08c0.596,0,1.08-0.484,1.08-1.08S17.401,6.116,16.804,6.116z"></path></svg></a></li>
+<li id="menu-item-3105222" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105222 @4P-TV"><a target="_blank" href="https://www.youtube.com/@4P-TV"><span class="screen-reader-text">youtube</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.8,8.001c0,0-0.195-1.378-0.795-1.985c-0.76-0.797-1.613-0.801-2.004-0.847c-2.799-0.202-6.997-0.202-6.997-0.202 h-0.009c0,0-4.198,0-6.997,0.202C4.608,5.216,3.756,5.22,2.995,6.016C2.395,6.623,2.2,8.001,2.2,8.001S2,9.62,2,11.238v1.517 c0,1.618,0.2,3.237,0.2,3.237s0.195,1.378,0.795,1.985c0.761,0.797,1.76,0.771,2.205,0.855c1.6,0.153,6.8,0.201,6.8,0.201 s4.203-0.006,7.001-0.209c0.391-0.047,1.243-0.051,2.004-0.847c0.6-0.607,0.795-1.985,0.795-1.985s0.2-1.618,0.2-3.237v-1.517 C22,9.62,21.8,8.001,21.8,8.001z M9.935,14.594l-0.001-5.62l5.404,2.82L9.935,14.594z"></path></svg></a></li>
+<li id="menu-item-3231683" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3231683 4PSpielemagazin"><a target="_blank" href="https://x.com/4PSpielemagazin"><span class="screen-reader-text">X</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.5222 10.7714L19.4785 4H18.0671L12.8952 9.87954L8.76437 4H4L10.2466 12.8909L4 19.9918H5.41155L10.8732 13.7828L15.2356 19.9918H20L13.5218 10.7714H13.5222ZM11.5889 12.9692L10.956 12.0839L5.92015 5.03921H8.0882L12.1522 10.7245L12.7851 11.6098L18.0677 18.9998H15.8997L11.5889 12.9696V12.9692Z" /></svg></a></li>
+</ul>	</nav><!-- .social-navigation -->
+	
+	</aside>
+	<aside id="desktop-sidebar-fallback" class="desktop-sidebar dir-left">
+		<button class="desktop-menu-toggle">
+			<svg class="svg-icon" width="20" height="20" aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" /><path d="M0 0h24v24H0z" fill="none" /></svg>			Schließen		</button>
+		</aside>
+
+<div id="page" class="site">
+	<a class="skip-link screen-reader-text" href="#main">Zum Inhalt springen</a>
+
+	
+	<header id="masthead" class="site-header hide-header-search"
+			[class]="searchVisible ? 'show-header-search site-header ' : 'hide-header-search site-header'">
+
+					
+			<div class="middle-header-contain">
+				<div class="wrapper">
+					
+											<div id="social-nav-contain" class="desktop-only">
+								<nav class="social-navigation" aria-label="Social Media Menü" toolbar="(min-width: 767px)" toolbar-target="social-nav-contain">
+		<ul id="menu-social-menu-1" class="social-links-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3384951 @4p_games"><a target="_blank" href="https://www.tiktok.com/@4p_games"><span class="screen-reader-text">tiktok</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.3,10.1c-0.2,0-0.3,0-0.5,0c-1.8,0-3.4-0.9-4.4-2.4c0,3.7,0,7.9,0,8c0,3.3-2.6,5.9-5.9,5.9s-5.9-2.6-5.9-5.9s2.6-5.9,5.9-5.9c0.1,0,0.2,0,0.4,0v2.9c-0.1,0-0.2,0-0.4,0c-1.7,0-3,1.4-3,3s1.4,3,3,3s3.1-1.3,3.1-3c0-0.1,0-13.6,0-13.6h2.8c0.3,2.5,2.3,4.5,4.8,4.6V10.1z" /></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105220 "><a target="_blank" href="https://www.facebook.com/4PSpielemagazin/"><span class="screen-reader-text">Facebok</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12c0-5.5-4.5-10-10-10z"></path></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105221 "><a target="_blank" href="https://www.instagram.com/4p_de/"><span class="screen-reader-text">Instagram</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12,4.622c2.403,0,2.688,0.009,3.637,0.052c0.877,0.04,1.354,0.187,1.671,0.31c0.42,0.163,0.72,0.358,1.035,0.673 c0.315,0.315,0.51,0.615,0.673,1.035c0.123,0.317,0.27,0.794,0.31,1.671c0.043,0.949,0.052,1.234,0.052,3.637 s-0.009,2.688-0.052,3.637c-0.04,0.877-0.187,1.354-0.31,1.671c-0.163,0.42-0.358,0.72-0.673,1.035 c-0.315,0.315-0.615,0.51-1.035,0.673c-0.317,0.123-0.794,0.27-1.671,0.31c-0.949,0.043-1.233,0.052-3.637,0.052 s-2.688-0.009-3.637-0.052c-0.877-0.04-1.354-0.187-1.671-0.31c-0.42-0.163-0.72-0.358-1.035-0.673 c-0.315-0.315-0.51-0.615-0.673-1.035c-0.123-0.317-0.27-0.794-0.31-1.671C4.631,14.688,4.622,14.403,4.622,12 s0.009-2.688,0.052-3.637c0.04-0.877,0.187-1.354,0.31-1.671c0.163-0.42,0.358-0.72,0.673-1.035 c0.315-0.315,0.615-0.51,1.035-0.673c0.317-0.123,0.794-0.27,1.671-0.31C9.312,4.631,9.597,4.622,12,4.622 M12,3 C9.556,3,9.249,3.01,8.289,3.054C7.331,3.098,6.677,3.25,6.105,3.472C5.513,3.702,5.011,4.01,4.511,4.511 c-0.5,0.5-0.808,1.002-1.038,1.594C3.25,6.677,3.098,7.331,3.054,8.289C3.01,9.249,3,9.556,3,12c0,2.444,0.01,2.751,0.054,3.711 c0.044,0.958,0.196,1.612,0.418,2.185c0.23,0.592,0.538,1.094,1.038,1.594c0.5,0.5,1.002,0.808,1.594,1.038 c0.572,0.222,1.227,0.375,2.185,0.418C9.249,20.99,9.556,21,12,21s2.751-0.01,3.711-0.054c0.958-0.044,1.612-0.196,2.185-0.418 c0.592-0.23,1.094-0.538,1.594-1.038c0.5-0.5,0.808-1.002,1.038-1.594c0.222-0.572,0.375-1.227,0.418-2.185 C20.99,14.751,21,14.444,21,12s-0.01-2.751-0.054-3.711c-0.044-0.958-0.196-1.612-0.418-2.185c-0.23-0.592-0.538-1.094-1.038-1.594 c-0.5-0.5-1.002-0.808-1.594-1.038c-0.572-0.222-1.227-0.375-2.185-0.418C14.751,3.01,14.444,3,12,3L12,3z M12,7.378 c-2.552,0-4.622,2.069-4.622,4.622S9.448,16.622,12,16.622s4.622-2.069,4.622-4.622S14.552,7.378,12,7.378z M12,15 c-1.657,0-3-1.343-3-3s1.343-3,3-3s3,1.343,3,3S13.657,15,12,15z M16.804,6.116c-0.596,0-1.08,0.484-1.08,1.08 s0.484,1.08,1.08,1.08c0.596,0,1.08-0.484,1.08-1.08S17.401,6.116,16.804,6.116z"></path></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105222 @4P-TV"><a target="_blank" href="https://www.youtube.com/@4P-TV"><span class="screen-reader-text">youtube</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.8,8.001c0,0-0.195-1.378-0.795-1.985c-0.76-0.797-1.613-0.801-2.004-0.847c-2.799-0.202-6.997-0.202-6.997-0.202 h-0.009c0,0-4.198,0-6.997,0.202C4.608,5.216,3.756,5.22,2.995,6.016C2.395,6.623,2.2,8.001,2.2,8.001S2,9.62,2,11.238v1.517 c0,1.618,0.2,3.237,0.2,3.237s0.195,1.378,0.795,1.985c0.761,0.797,1.76,0.771,2.205,0.855c1.6,0.153,6.8,0.201,6.8,0.201 s4.203-0.006,7.001-0.209c0.391-0.047,1.243-0.051,2.004-0.847c0.6-0.607,0.795-1.985,0.795-1.985s0.2-1.618,0.2-3.237v-1.517 C22,9.62,21.8,8.001,21.8,8.001z M9.935,14.594l-0.001-5.62l5.404,2.82L9.935,14.594z"></path></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3231683 4PSpielemagazin"><a target="_blank" href="https://x.com/4PSpielemagazin"><span class="screen-reader-text">X</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.5222 10.7714L19.4785 4H18.0671L12.8952 9.87954L8.76437 4H4L10.2466 12.8909L4 19.9918H5.41155L10.8732 13.7828L15.2356 19.9918H20L13.5218 10.7714H13.5222ZM11.5889 12.9692L10.956 12.0839L5.92015 5.03921H8.0882L12.1522 10.7245L12.7851 11.6098L18.0677 18.9998H15.8997L11.5889 12.9696V12.9692Z" /></svg></a></li>
+</ul>	</nav><!-- .social-navigation -->
+							</div>
+					
+					
+					<div class="site-branding">
+
+	
+		<style>.site-header .custom-logo{height: 70px;max-height: 70px;max-width: 280px;width: 280px;}@media (max-width: 781px){.site-header .custom-logo{max-width: 175px;max-height: 44px;}}@media (min-width: 782px){.h-stk:not(.h-sub) .site-header .custom-logo{max-height: 90px;max-width: 360px;}.h-sub .site-header .custom-logo{max-width: 200px;max-height: 50px;}}@media (max-width: 1199px) and (min-width: 782px){.h-stk.h-cl:not(.h-sub) .site-header .custom-logo{max-width: 100%;width: auto;}}</style><a href="https://www.4p.de/" class="custom-logo-link" rel="home"><img data-perfmatters-preload width="280" height="70" src="https://www.4p.de/wp-content/uploads/sites/13/2024/04/new-logo-2.png" class="custom-logo" alt="4P.de" decoding="async" sizes="200px" fetchpriority="high"></a>	<div class="site-identity">
+											<p class="site-title"><a href="https://www.4p.de/"
+										 rel="home">4P.de</a></p>
+					
+					<p class="site-description">
+				News, Videos und Spieletests für PC, PS4, Xbox One, Switch, VR &amp; Handhelds auf 4P.de			</p>
+			</div><!-- .site-identity -->
+
+</div><!-- .site-branding -->
+
+					
+
+					<div class="nav-wrapper desktop-only">
+						<div id="tertiary-nav-contain">
+										<nav class="tertiary-menu nav3" aria-label="Tertiäres Menü" toolbar-target="tertiary-nav-contain" toolbar="(min-width: 767px)">
+				<ul id="menu-login-1" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3127002 "><a target="_blank" href="https://funke-login.4players.de/4players.php/login/?callback=https://forum.4pforen.4players.de/">Login / Registrieren</a></li>
+</ul>			</nav>
+								</div><!-- #tertiary-nav-contain -->
+
+						
+<div class="header-search-contain">
+	<button id="search-toggle" on="tap:AMP.setState( { searchVisible: !searchVisible } ), search-form-2.focus" aria-controls="search-menu" [aria-expanded]="searchVisible ? 'true' : 'false'" aria-expanded="false">
+		<span class="screen-reader-text" [text]="searchVisible ? 'Suche schließen' : 'Suche öffnen'">
+			Suche öffnen		</span>
+		<span class="search-icon"><svg class="svg-icon" width="28" height="28" aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" /><path d="M0 0h24v24H0z" fill="none" /></svg></span>
+		<span class="close-icon"><svg class="svg-icon" width="28" height="28" aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" /><path d="M0 0h24v24H0z" fill="none" /></svg></span>
+	</button>
+	<div id="header-search" [aria-expanded]="searchVisible ? 'true' : 'false'" aria-expanded="false">
+		
+<form role="search" method="get" class="search-form" action="https://www.4p.de/">
+	<label for="search-form-2">
+		<span class="screen-reader-text">Suche nach:</span>
+	</label>
+	<input type="search" id="search-form-2" class="search-field" placeholder="Suche &hellip;" value="" name="s" />
+	<button type="submit" class="search-submit">
+		<svg class="svg-icon" width="28" height="28" aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" /><path d="M0 0h24v24H0z" fill="none" /></svg>		<span class="screen-reader-text">
+			Suche		</span>
+	</button>
+</form>
+	</div><!-- #header-search -->
+</div><!-- .header-search-contain -->
+					</div><!-- .nav-wrapper -->
+
+					
+					
+					
+											<button class="mobile-menu-toggle" on="tap:mobile-sidebar.toggle" aria-label="Navigation">
+							<svg class="svg-icon" width="20" height="20" aria-hidden="true" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none" /><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" /></svg>							<span>Menü</span>
+						</button>
+					
+					
+					
+				</div><!-- .wrapper -->
+			</div><!-- .middle-header-contain -->
+
+
+							<div class="bottom-header-contain desktop-only">
+					<div class="wrapper">
+						<div id="site-navigation">
+									<nav class="main-navigation nav1 dd-menu" aria-label="Hauptmenü" toolbar-target="site-navigation" toolbar="(min-width: 767px)">
+			<ul id="menu-primary-1" class="main-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396965 news"><a href="https://www.4p.de/news">News</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-3396966 test"><a href="https://www.4p.de/test">Tests</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396969 spiele"><a href="https://www.4p.de/spiele">Spiele</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396994 pc_cdrom"><a href="https://www.4p.de/thema/pc_cdrom">PC</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396995 playstation5"><a href="https://www.4p.de/thema/playstation5">PlayStation 5</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396996 xboxseriesx"><a href="https://www.4p.de/thema/xboxseriesx">Xbox Series X | S</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396997 nintendo-switch-2"><a href="https://www.4p.de/thema/nintendo-switch-2">Nintendo Switch 2</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396999 3117078"><a href="https://www.4p.de/spiele/releasekalender-neue-spiele-2024/3117078">Neue Releases</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396970 genre"><a href="https://www.4p.de/genre">Genre</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396975 adventure"><a href="https://www.4p.de/thema/adventure">Adventure</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396978 action_adventure"><a href="https://www.4p.de/thema/action_adventure">Action-Adventure</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396979 pruegeln_kaempfen"><a href="https://www.4p.de/thema/pruegeln_kaempfen">Fighting Games</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396980 plattformer"><a href="https://www.4p.de/thema/plattformer">Plattformer</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396981 rennspiel"><a href="https://www.4p.de/thema/rennspiel">Rennspiele</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396982 rollenspiel"><a href="https://www.4p.de/thema/rollenspiel">Rollenspiel</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396983 shooter"><a href="https://www.4p.de/thema/shooter">Shooter</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396984 simulation"><a href="https://www.4p.de/thema/simulation">Simulation</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396985 taktik_strategie"><a href="https://www.4p.de/thema/taktik_strategie">Strategie</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396986 survival_crafting"><a href="https://www.4p.de/thema/survival_crafting">Survival</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396971 topliste"><a href="https://www.4p.de/topliste">Toplisten</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396972 specials"><a href="https://www.4p.de/specials">Specials</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396987 kolumne"><a href="https://www.4p.de/specials/kolumne">Kolumnen</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396988 podcast"><a href="https://www.4p.de/specials/podcast">Podcast</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396989 vorschau"><a href="https://www.4p.de/specials/vorschau">Vorschau</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-3396973 tipps"><a href="https://www.4p.de/tipps">Tipps &amp; Tricks</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396991 deals"><a href="https://www.4p.de/tipps/deals">Deals</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3396992 guides"><a href="https://www.4p.de/tipps/guides">Guides</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3396974 gta-6-kommt-und-ihr-seid-live-dabei"><a href="https://www.4p.de/gta-6-kommt-und-ihr-seid-live-dabei">GTA 6</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3434849 4p-chatbot"><a href="https://www.4p.de/4p-chatbot">Chatbot</a></li>
+</ul>		</nav>
+								</div>
+
+											</div><!-- .wrapper -->
+				</div><!-- .bottom-header-contain -->
+					
+					<div class="sticky-bg"></div>
+			</header><!-- #masthead -->
+
+	<div class="site-breadcrumb"><div class="wrapper"><ol><li><a href="https://www.4p.de/">4p.de</a></li> » <li><a href="https://www.4p.de/test">Tests</a></li> » <li class="breadcrumb_last" aria-current="page"><strong>Schrödinger&#8217;s Call im Test: Dieses Spiel hält mich leider für dumm</strong></li></ol></div></div>
+	
+	
+	<div id="content" class="site-content">
+
+	<section id="primary"
+			 class="content-area category-test tag-adventure tag-pc_cdrom tag-switch">
+		<div class="contentAd--sky1 sta">
+	<div id="sky1" class="ad">
+		<script>
+			Spark.cmd.push(function () {
+				Spark.definitionService.displaySlot('sky1');
+			});
+		</script>
+	</div>
+</div>
+<div class="contentAd--skyl sta">
+	<div id="skyl" class="ad">
+		<script>
+			Spark.cmd.push(function () {
+				Spark.definitionService.displaySlot('skyl');
+			});
+		</script>
+	</div>
+</div>
+<div class="contentAd--sb1 sta">
+	<div id="sb1" class="ad">
+		<script>
+			Spark.cmd.push(function () {
+				Spark.definitionService.displaySlot('sb1');
+			});
+		</script>
+	</div>
+</div>
+		<main id="main" class="site-main">
+
+			
+	<header class="entry-header">
+			<span class="cat-links"><span class="screen-reader-text">Veröffentlicht in</span><a href="https://www.4p.de/test" rel="category tag">Tests</a></span>			<h1 class="entry-title ">
+		Schrödinger&#8217;s Call im Test: Dieses Spiel hält mich leider für dumm		</h1>
+					<div class="entry-subhead">
+												<div class="entry-meta">
+					<span class="author-avatar"><img data-perfmatters-preload alt="Avatar photo" src="https://www.4p.de/wp-content/uploads/sites/13/2025/10/jonashoeger-80x80.jpg" srcset="https://www.4p.de/wp-content/uploads/sites/13/2025/10/jonashoeger-160x160.jpg 2x" class="avatar avatar-80 photo" height="80" width="80" fetchpriority="high"></span>
+			<span class="byline">
+				<span>von</span>
+				<span class="author vcard"><a class="url fn n" href="https://www.4p.de/author/jonashoeger">Jonas Höger</a></span> 			</span><!-- .byline -->
+			<span class="posted-on"><time class="entry-date published" datetime="2026-12-11T16:05:20+01:00">11.12.2026 - 16:05 Uhr</time><time class="updated" datetime="2026-12-11T16:05:24+01:00">11.12.2026 - 16:05 Uhr</time></span>				</div><!-- .meta-info -->
+								</div>
+			<div class="lead">
+			<p>Lass mich doch mal selbst ein bisschen nachdenken!</p>
+		</div>
+		</header>
+
+	<div class="header-featured-video-wrapper">
+	
+			<figure class="post-thumbnail">
+
+				<div class="fd-has-video-autoplay"><img width="721" height="406" src="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?w=721" class="attachment-newspack-featured-image size-newspack-featured-image wp-post-image" alt="Ein Screenshot von Schrödingers Call." loading="eager" data-hero-candidate="1" fetchpriority="high" decoding="async" srcset="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg 1920w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=300,169 300w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=768,432 768w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=1024,576 1024w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=1536,864 1536w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=371,209 371w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=557,313 557w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=650,366 650w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=721,406 721w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=744,419 744w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=1200,675 1200w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=780,439 780w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-test-aufmacher.jpg?resize=400,225 400w" sizes="(max-width: 1111px) 90vw, 1000px" /></div>		<figcaption><span class="hero-image-caption-container"><span class="hero-image-caption">Schrödinger's Call betört im Test mit einer berührenden Geschichte. Aber reicht das?</span> <span class="image-credit"><span class="credit-label-wrapper">Credit:</span> Acrobatic Chirimenjako / SHUEISHA GAMES / Adobe Photoshop / 4P [M]</span></span></figcaption>
+		
+			</figure><!-- .post-thumbnail -->
+
+		<div id="fd-video-slot-fd-video-instance-1" class="fd-video-slot" data-fd-slot="fd-video-instance-1" style="width:100%;"></div>	</div>
+	
+				<div class="main-content">
+
+					
+
+
+<article id="post-3443048" class="post-3443048 post type-post status-publish format-standard has-post-thumbnail hentry category-test tag-adventure tag-pc_cdrom tag-switch entry">
+
+    <div class="entry-content">
+        <aside>
+			<div class="sticky-container">
+				<div class="contentAd--mr1 sta">
+	<div id="mr1" class="ad">
+		<script>
+			Spark.cmd.push(function () {
+				Spark.definitionService.displaySlot('mr1');
+			});
+		</script>
+	</div>
+</div>
+<div class="contentAd--mr2 sta">
+	<div id="mr2" class="ad">
+		<script>
+			Spark.cmd.push(function () {
+				Spark.definitionService.displaySlot('mr2');
+			});
+		</script>
+	</div>
+</div>
+			</div>
+        </aside>
+        <article class="article-body">
+			
+			
+			<div> <p class="wp-block-paragraph">Zu Beginn dieses Tests wisst ihr noch nicht, ob <strong>Schrödinger‘s Call</strong> ein gutes oder ein schlechtes Spiel ist. Es ist so lange beides, bis ihr weiterlest und am Ende dann mein finales Urteil erfahrt, das die Ungewissheit vertreibt, diesen Schwebezustand auflöst. <strong>Genau wie die Katze aus dem berühmten Gedankenexperiment</strong> des Physikers Erwin Schrödinger, die als tot und lebendig zugleich gilt, bis man nachschaut.</p> <p class="wp-block-paragraph">Wieso das nur aus drei Entwickler*innen bestehende, japanische Studio <strong>Acrobatic Chirimenjako</strong> für ihren Debüttitel ausgerechnet diesen Namen gewählt hat? Das müsst ihr schon selbst herausfinden. Nur so viel: Schrödinger’s Call spielt mit euren Erwartungen und viele offene Fragen klären sich erst am Ende dieser <strong>rund elfstündigen, emotionalen Reise</strong>. Die Frage nach dem Spaßfaktor hingegen beantwortet sich schon deutlich früher, wie mein Test euch alsbald zeigen wird.<div id="po1-1" class="ad  sta"><script>
+		Spark.cmd.push(function () {
+			Spark.definitionService.defineSlot(
+				{
+					name: 'po1',
+					id: 'po1-1',
+					sizes: [[300,100], [300,150], [970,540]],
+					targetings: {
+						pos: 'po1',
+						poscount: '1'
+					}
+				}
+			);
+			Spark.definitionService.displaySlot('po1-1');
+		});
+	</script></div></p> <h2 id="h-schrodinger-s-call-who-the-fuck-is-mary" class="wp-block-heading">Schrödinger’s Call: Who the fuck is Mary?</h2> <p class="wp-block-paragraph"><strong>Der Mond fällt auf die Erde, alles Leben erlischt. </strong>Kommt euch bekannt vor? Dann habt ihr vermutlich The Legend of Zelda: Majora’s Mask gespielt und mindestens einmal versagt, die Katastrophe aufzuhalten. In Schrödinger’s Call spielt ihr nun aber ganz offensichtlich nicht Link, sondern Mary und müsst den Weltuntergang auch nicht verhindern. Stattdessen gilt es, <strong>den verstorbenen Seelen Beistand zu leisten</strong> und ihnen dabei zu helfen, sich von der vergangenen Welt zu lösen, um ins Jenseits überzusiedeln.</p> <figure data-wp-context='{"imageId":"6b1fc3b6ad0cd"}' data-wp-interactive="core/image" data-wp-key="6b1fc3b6ad0cd" class="wp-block-image size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" height="576" width="1024" src="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?w=1024" alt="Ein Screenshot von Schrödingers Call." class="wp-image-3443066" srcset="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg 1920w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=300,169 300w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=768,432 768w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=1024,576 1024w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=1536,864 1536w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=371,209 371w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=557,313 557w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=650,366 650w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=721,406 721w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=744,419 744w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=1200,675 1200w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=780,439 780w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=400,225 400w" sizes="(max-width: 781px) 90vw, (max-width: 1111px) 58.5vw, 650px" /><button class="lightbox-trigger" type="button" aria-haspopup="dialog" data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel" data-wp-init="callbacks.initTriggerButton" data-wp-on--click="actions.showLightbox" data-wp-style--right="state.thisImage.buttonRight" data-wp-style--top="state.thisImage.buttonTop"> <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewbox="0 0 12 12"><path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z"></path></svg></button><figcaption class="wp-element-caption">Okay, aber wer ist Mary denn nun eigentlich wirklich? Das ist das wohl größte Mysterium des Spiels. <span class="image-credit"><span class="credit-label-wrapper">Credit:</span> Acrobatic Chirimenjako / SHUEISHA GAMES / 4P Screenshot</span></figcaption></figure><p class="wp-block-paragraph">Also schnallt ihr euch hinter den Hörer, macht mehr Anrufe als ein Call-Center und versucht, die häufig sehr lückenhaften Erinnerungen eurer hilfsbedürftigen Patient*innen zu schließen, ihre <strong>komplexen sozialen Dramen</strong> aufzuschlüsseln und ihnen schlussendlich Frieden zu bringen. Allerdings gibt es da noch ein ganz anderes Rätsel: <strong>Wer ist Mary überhaupt?</strong> Wieso hat sie diese Aufgabe auferlegt bekommen? Und ist hier wirklich alles, wie es scheint? Das gilt es, mit Ingame-Notizbuch und ein bisschen Gehirnschmalz herauszubekommen.</p> <aside>			<div
+								class="newspack-popup-container newspack-popup hidden   newspack-inline-popup  newspack-lightbox-no-border     "
+				role="button"
+				tabindex="0"
+				style="background-color:#194b6b;color:#fff"
+				id="id_3341342"
+				data-segments=""
+				data-frequency="0,0,1,day"
+											>
+				
+<div class="wp-block-columns newsletter-sec is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column newsletter-sec-right is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<h4 class="wp-block-heading" id="h-4p-gaming-newsletter">4P-Gaming Newsletter</h4>
+
+
+
+<p class="wp-block-paragraph">Erhaltet jede Woche die heißesten Gaming-News, exklusive Einblicke und spannende Tests - direkt in euer Postfach.</p>
+
+
+
+<style>*{box-sizing: border-box;}.cr-mail-responsive,.cr-mail-responsive *{box-sizing: unset;}.cr_site{margin:0;padding:75px 0 0 0;text-align:center;background-color:#eeeeee;}.cr_font{font-size: 14px;font-family: Arial;}.cr_page{width: 100% !important;max-width:640px}.cr_body{border-radius:8px;line-height:150%;font-family:Helvetica;font-size:12px;color:#333333;}.cr_body h2,.cr_header h2{font-size:22px;line-height:28px;margin:0 0 10px 0;}.cr_body h1,.cr_header h2{font-size:28px;margin-bottom:15px;padding:0;margin-top:0;}.cr_page{margin:0 auto 10px auto;text-align:left;}.cr_header{text-align:center;background: transparent !Important;}.cr_header img{max-width: 100%;}.cr_body label,.cr_body .label{float:none;clear:both;display:inline-block;width:auto;margin-top:8px;text-align:left;font-weight:bold;position:relative;}.cr_body .no-label{font-weight: normal;}.cr_body #editable_content{padding:20px;}.editable-content{padding:20px}.cr_button{display:inline-block;font-family:'Helvetica',Arial,sans-serif;width:100%;white-space:nowrap;height:32px;margin:5px 0;padding:0 22px;text-decoration:none;text-align:center;font-weight:bold;font-style:normal;font-size:15px;line-height:32px;cursor:pointer;border:0;-moz-border-radius:4px;border-radius:4px;-webkit-border-radius:4px;vertical-align:top;}.cr_button{background-color:#e3010f;color:#ffffff;}.cr_button:hover,.cr_button-small:hover{opacity:0.7;filter:alpha(opacity=70);}.powered{padding:20px 0;width:560px;margin:0 auto;}.cr_ipe_item label{line-height:150%;font-size:14px;}.cr_ipe_item textarea{background: none repeat scroll 0 0 #ffffff;border-radius:3px;border: 1px solid #ccc;font-family: Helvetica;font-size: 16px;}.cr_ipe_item input{background: none repeat scroll 0 0 #ffffff;border-radius:3px;border: 1px solid #ccc;padding: 12px;font-family: Helvetica;font-size: 16px;}.cr_ipe_item select{background: none repeat scroll 0 0 #ffffff;border-radius:3px;border: 1px solid #ccc;padding: 12px !Important;display: block;margin: 0;padding: 5px;width: 100%;font-family: Helvetica;font-size: 16px;}.cr_ipe_item input.cr_ipe_radio,input.cr_ipe_checkbox{-moz-binding: none;-moz-box-sizing: border-box;background-color: -moz-field !important;border: 2px inset ThreeDFace !important;color: -moz-fieldtext !important;cursor: default;height: 13px;padding: 0 !important;width: 13px;}.cr_ipe_item input.cr_ipe_radio{-moz-appearance: radio;border-radius: 100% 100% 100% 100% !important;margin: 3px 3px 0 5px;}.cr_ipe_item{margin: 0px 10px;padding: 0px 10px;}.submit_container{text-align:center}.cr_ipe_item.inactive{display:none;}.imprint{font-size:0.8em;}.cr_captcha{padding-left:130px;}.cr_error{font-size:1.1em;padding:10px;}.clever_form_error{background-color:#f99;color:#000;border:1px solid #f22 !important}.clever_form_note{margin:26px 0 0 3px;position:absolute;display:inline;padding: 2px 4px;font-weight:bold;background-color:#f2ecb5;color:#000;font-size:12px !important;}.cr_form-flex{display: flex;}.cr_form-flex>.cr_form-inputgroup{flex-grow:1;margin-right: 5px;}.cr_form-flex>.cr_form-inputgroup:last-child{margin-right: 0px;}.cr_form-flex input{width:100%;}.cr_site{background-color:#eee;}.cr_header{color:#000000;}.cr_body{background-color:#ffffff;font-size:12px;color:#000000;}.cr_hr{background-color:#ccc;}.cr_site a{border-bottom:3px solid #e3010f;}.imprint{color:#000;}</style>
+
+<form class="layout_form cr_form cr_font" action="https://newsletter.4p.de/f/234252-393804/wcs/" method="post" target="_blank">
+	<div class="cr_body cr_page cr_font formbox">
+		<div class="non_sortable">
+			
+		</div>
+		
+		<div class="editable_content">
+		<div id="8949278" rel="email" class="ui-sortable musthave" >
+<input id="text8949278" name="email" placeholder="E-Mail*" value="" type="text"  /><button type="submit" class="cr_button" id="subscribeButton">Jetzt anmelden</button>
+</div><div id="8949280" rel="mce_text" class="ui-sortable">
+<div class="mce_text"><p><span  mce_>Mit meiner Anmeldung zum Newsletter stimme ich der <a href="https://www.4p.de/werbevereinbarung" mce_href="https://www.4p.de/werbevereinbarung" title="Werbevereinbarung" target="_blank" style="" rel="noopener">Werbevereinbarung</a> zu. Eine Abmeldung ist jederzeit über einen Link im Newsletter möglich.</span></p></div>
+</div><div id="8949282" rel="text" class="cr_ipe_item ui-sortable inactive" >
+<label for="text8949282" class="itemname">Opt-In Version</label> <input id="text8949282" name="1190727" type="text" value="FDOI0003"  />
+</div><div id="8949283" rel="text" class="cr_ipe_item ui-sortable inactive" >
+<label for="text8949283" class="itemname">Kampagne</label> <input id="text8949283" name="1190726" type="text" value="Artikel"  />
+</div><div id="8949284" rel="text" class="cr_ipe_item ui-sortable inactive" >
+<label for="text8949284" class="itemname">Kontaktkanal</label> <input id="text8949284" name="1190725" type="text" value="Website"  />
+</div>
+        </div>
+        
+	
+    </div>
+
+    
+</form>
+<script type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+window.dataLayer = window.dataLayer || [];
+
+// Push beim Laden der Seite (Widget wurde gesehen)
+window.dataLayer.push({
+    'event': 'newsletter',
+    'nl_event_category': 'view',
+	'nl_label': 'gaming'
+});
+
+// Event Listener für den Klick auf den "Jetzt anmelden"-Button
+document.getElementById("subscribeButton").addEventListener("click", function() {
+    window.dataLayer.push({
+        'event': 'newsletter',
+        'nl_event_category': 'subscription',
+		'nl_label': 'gaming'
+    });
+    console.log("dataLayer push: subscription");
+});
+</script>
+</div>
+</div>
+</div>
+</div>
+			</div>
+		</aside> <h2 id="h-vorprogrammierter-herzschmerz" class="wp-block-heading">Vorprogrammierter Herzschmerz</h2> <p class="wp-block-paragraph">Als Visual Novel ist <strong>die Story wenig überraschend die größte Stärke</strong> von Schrödinger’s Call: Sowohl das allumspannende Mysterium rund um Mary als auch die einzelnen Geschichten der verstorbenen Tiermenschen bedienen gekonnt die Gefühlsklaviatur und erweichen mein Herz mit ihren tragischen Schicksalen, spannen mich gleichzeitig auf die Folter, bevor ich die ausgelegten Puzzlestücke zusammensetze und zur Lösung komme.<strong> Liebe und Freundschaft, Verlust und Rache</strong> sind Themen, die hier elegant und mit Fingerspitzengefühl ihren Platz finden.</p> <figure data-wp-context='{"imageId":"6b1fc3b6ae1a3"}' data-wp-interactive="core/image" data-wp-key="6b1fc3b6ae1a3" class="wp-block-image size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" height="576" width="1024" src="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?w=1024" alt="Ein Screenshot von Schrödingers Call." class="wp-image-3443068" srcset="https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg 1920w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=300,169 300w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=768,432 768w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=1024,576 1024w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=1536,864 1536w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=371,209 371w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=557,313 557w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=650,366 650w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=721,406 721w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=744,419 744w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=1200,675 1200w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=780,439 780w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=400,225 400w" sizes="(max-width: 781px) 90vw, (max-width: 1111px) 58.5vw, 650px" /><button class="lightbox-trigger" type="button" aria-haspopup="dialog" data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel" data-wp-init="callbacks.initTriggerButton" data-wp-on--click="actions.showLightbox" data-wp-style--right="state.thisImage.buttonRight" data-wp-style--top="state.thisImage.buttonTop"> <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewbox="0 0 12 12"><path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z"></path></svg></button><figcaption class="wp-element-caption">Am Ende jeder Episode erfolgt ein Showdown, in dem euer Wissen abgefragt wird und ihr das Problem der jeweiligen Person final löst. <span class="image-credit"><span class="credit-label-wrapper">Credit:</span> Acrobatic Chirimenjako / SHUEISHA GAMES / 4P Screenshot</span></figcaption></figure><p class="wp-block-paragraph">Da wäre zum Beispiel Lucy, die<strong> ein letztes Mal mit ihrem Sohn William sprechen </strong>möchte, nachdem sie jahrelang getrennt waren. Allerdings sind die beiden nicht gerade einvernehmlich auseinandergegangen, ich muss hier also tiefe Wunden flicken. Und wie erkläre ich Violet, warum ihr Ehemann Cyrus <strong>einen Tag nach der Hochzeit spurlos verschwunden</strong> ist? Gerade, wo des Rätsels Lösung vielleicht lieber ungesagt bleiben sollte. Obwohl alle fünf Episoden einen gewissen Grad an Emotionalität gemein haben, beleuchten sie unterschiedliche Schicksale und Facetten.</p> </div>        </article>
+		<html><body><div class="page-links">Seiten: <span class="post-page-numbers current" aria-current="page">1</span> <a href="https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048/2" class="post-page-numbers">2</a> <a href="https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048/3" class="post-page-numbers">Fazit</a> <a href="https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048/4" class="post-page-numbers last">Pro &amp; Kontra</a></div><script id="perfmatters-delayed-scripts-js">(function(){window.pmDC=1;window.pmDT=15;if(window.pmDT){var e=setTimeout(d,window.pmDT*1e3)}const t=["keydown","mousedown","mousemove","wheel","touchmove","touchstart","touchend"];const n={normal:[],defer:[],async:[]};const o=[];const i=[];var r=false;var a="";window.pmIsClickPending=false;t.forEach(function(e){window.addEventListener(e,d,{passive:true})});if(window.pmDC){window.addEventListener("touchstart",b,{passive:true});window.addEventListener("mousedown",b)}function d(){if(typeof e!=="undefined"){clearTimeout(e)}t.forEach(function(e){window.removeEventListener(e,d,{passive:true})});if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",s)}else{s()}}async function s(){c();u();f();m();await w(n.normal);await w(n.defer);await w(n.async);await p();document.querySelectorAll("link[data-pmdelayedstyle]").forEach(function(e){e.setAttribute("href",e.getAttribute("data-pmdelayedstyle"))});window.dispatchEvent(new Event("perfmatters-allScriptsLoaded")),E().then(()=>{h()})}function c(){let o={};function e(t,e){function n(e){return o[t].delayedEvents.indexOf(e)>=0?"perfmatters-"+e:e}if(!o[t]){o[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},delayedEvents:[]};t.addEventListener=function(){arguments[0]=n(arguments[0]);o[t].originalFunctions.add.apply(t,arguments)};t.removeEventListener=function(){arguments[0]=n(arguments[0]);o[t].originalFunctions.remove.apply(t,arguments)}}o[t].delayedEvents.push(e)}function t(t,n){const e=t[n];Object.defineProperty(t,n,{get:!e?function(){}:e,set:function(e){t["perfmatters"+n]=e}})}e(document,"DOMContentLoaded");e(window,"DOMContentLoaded");e(window,"load");e(document,"readystatechange");t(document,"onreadystatechange");t(window,"onload")}function u(){let n=window.jQuery;Object.defineProperty(window,"jQuery",{get(){return n},set(t){if(t&&t.fn&&!o.includes(t)){t.fn.ready=t.fn.init.prototype.ready=function(e){if(r){e.bind(document)(t)}else{document.addEventListener("perfmatters-DOMContentLoaded",function(){e.bind(document)(t)})}};const e=t.fn.on;t.fn.on=t.fn.init.prototype.on=function(){if(this[0]===window){function t(e){e=e.split(" ");e=e.map(function(e){if(e==="load"||e.indexOf("load.")===0){return"perfmatters-jquery-load"}else{return e}});e=e.join(" ");return e}if(typeof arguments[0]=="string"||arguments[0]instanceof String){arguments[0]=t(arguments[0])}else if(typeof arguments[0]=="object"){Object.keys(arguments[0]).forEach(function(e){delete Object.assign(arguments[0],{[t(e)]:arguments[0][e]})[e]})}}return e.apply(this,arguments),this};o.push(t)}n=t}})}function f(){document.querySelectorAll("script[type=pmdelayedscript]").forEach(function(e){if(e.hasAttribute("src")){if(e.hasAttribute("defer")&&e.defer!==false){n.defer.push(e)}else if(e.hasAttribute("async")&&e.async!==false){n.async.push(e)}else{n.normal.push(e)}}else{n.normal.push(e)}})}function m(){var o=document.createDocumentFragment();[...n.normal,...n.defer,...n.async].forEach(function(e){var t=e.getAttribute("src");if(t){var n=document.createElement("link");n.href=t;if(e.getAttribute("data-perfmatters-type")=="module"){n.rel="modulepreload"}else{n.rel="preload";n.as="script"}o.appendChild(n)}});document.head.appendChild(o)}async function w(e){var t=e.shift();if(t){await l(t);return w(e)}return Promise.resolve()}async function l(t){await v();return new Promise(function(e){const n=document.createElement("script");[...t.attributes].forEach(function(e){let t=e.nodeName;if(t!=="type"){if(t==="data-perfmatters-type"){t="type"}n.setAttribute(t,e.nodeValue)}});if(t.hasAttribute("src")){n.addEventListener("load",e);n.addEventListener("error",e)}else{n.text=t.text;e()}t.parentNode?t.parentNode.replaceChild(n,t):e()})}async function p(){r=true;await v();document.dispatchEvent(new Event("perfmatters-DOMContentLoaded"));await v();window.dispatchEvent(new Event("perfmatters-DOMContentLoaded"));await v();document.dispatchEvent(new Event("perfmatters-readystatechange"));await v();if(document.perfmattersonreadystatechange){document.perfmattersonreadystatechange()}await v();window.dispatchEvent(new Event("perfmatters-load"));await v();if(window.perfmattersonload){window.perfmattersonload()}await v();o.forEach(function(e){e(window).trigger("perfmatters-jquery-load")})}async function v(){return new Promise(function(e){requestAnimationFrame(e)})}function h(){window.removeEventListener("touchstart",b,{passive:true});window.removeEventListener("mousedown",b);i.forEach(e=>{if(e.target.outerHTML===a){e.target.dispatchEvent(new MouseEvent("click",{view:e.view,bubbles:true,cancelable:true}))}})}function E(){return new Promise(e=>{window.pmIsClickPending?g=e:e()})}function y(){window.pmIsClickPending=true}function g(){window.pmIsClickPending=false}function L(e){e.target.removeEventListener("click",L);C(e.target,"pm-onclick","onclick");i.push(e),e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();g()}function b(e){if(e.target.tagName!=="HTML"){if(!a){a=e.target.outerHTML}window.addEventListener("touchend",A);window.addEventListener("mouseup",A);window.addEventListener("touchmove",k,{passive:true});window.addEventListener("mousemove",k);e.target.addEventListener("click",L);C(e.target,"onclick","pm-onclick");y()}}function k(e){window.removeEventListener("touchend",A);window.removeEventListener("mouseup",A);window.removeEventListener("touchmove",k,{passive:true});window.removeEventListener("mousemove",k);e.target.removeEventListener("click",L);C(e.target,"pm-onclick","onclick");g()}function A(e){window.removeEventListener("touchend",A);window.removeEventListener("mouseup",A);window.removeEventListener("touchmove",k,{passive:true});window.removeEventListener("mousemove",k)}function C(e,t,n){if(e.hasAttribute&&e.hasAttribute(t)){event.target.setAttribute(n,event.target.getAttribute(t));event.target.removeAttribute(t)}}})();</script></body></html>    </div><!-- .entry-content -->
+
+    <footer class="entry-footer">
+		<span class="tags-links"><span>Tags </span><a href="https://www.4p.de/thema/adventure" rel="tag">Adventure</a><span class="sep">,&nbsp;</span><a href="https://www.4p.de/thema/pc_cdrom" rel="tag">PC-CDROM</a><span class="sep">,&nbsp;</span><a href="https://www.4p.de/thema/switch" rel="tag">Switch</a></span>    </footer><!-- .entry-footer -->
+
+	
+</article><!-- #post-${ID} -->
+<div id="comments" class="comments-area"
+	 data-post-id="3443048" data-comments-per-page="5"
+	 data-forum-url="https://forum.4pforen.4players.de" data-forum-id="62">
+
+	<div class="comments-title-wrap">
+		<a href="https://forum.4pforen.4players.de/viewtopic.php?f=62&#038;t=522844&view=unread#unread" class="comments-title-link">
+			<span class="comments-title"><b>Kommentare</b></span><!-- .comments-title -->
+			<div class="discussion-meta">
+				<p class="discussion-meta-info">
+					<svg class="svg-icon" width="24" height="24" aria-hidden="true" role="img" focusable="false"
+						 viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg"
+						 xmlns:xlink="http://www.w3.org/1999/xlink">
+						<path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18z"></path>
+						<path d="M0 0h24v24H0z" fill="none"></path>
+					</svg>
+					<span>0 Kommentare</span>
+				</p>
+			</div><!-- .discussion-meta -->
+		</a>
+	</div><!-- .comments-title-flex -->
+
+	
+	<div class="comment-form-flex">
+		<span class="screen-reader-text">Hinterlassen Sie bitte einen Kommentar.</span>
+		<div id="respond" class="comment-respond">
+			<p class="form-submit">
+				<button onclick="location.href='https://forum.4pforen.4players.de/posting.php?mode=reply&#038;f=62&#038;t=522844'" type="button">
+					Kommentieren
+				</button>
+			</p>
+		</div><!-- #respond -->
+	</div><!-- .comment-form-flex -->
+
+	</div><!-- #comments -->
+				</div><!-- .main-content -->
+
+						<!-- Taboola Loader -->
+			<script type="text/plain" class="cmplazyload" data-cmp-vendor="42">
+				const taboolaPubNames = [
+					{
+						"uaIdentifier": "default",
+						"taboolaPubName": "funke-4pde"
+					},
+									{
+						"uaIdentifier": "iPhone.*CleverPushApp",
+						"taboolaPubName": "funke-4pdeios"
+					},
+															{
+						"uaIdentifier": "Android.*CleverPushApp",
+						"taboolaPubName": "funke-4pdeandroid"
+					}
+									];
+
+				function getTaboolaPubName() {
+					const userAgent = navigator.userAgent;
+					let defaultPubName = '';
+
+					for (const item of taboolaPubNames) {
+						if (item.uaIdentifier === 'default') {
+							defaultPubName = item.taboolaPubName;
+						} else {
+							const regex = new RegExp(item.uaIdentifier, 'i');
+							if (regex.test(userAgent)) {
+								return item.taboolaPubName;
+							}
+						}
+					}
+
+					return defaultPubName;
+				}
+
+				// FDPUB-1348: replaced loader tag per Taboola JS-tag-to-private-traffic-migration
+				(function () {
+					var PUBLISHER_ID = getTaboolaPubName();
+					var PAGE_TYPE    = 'article';
+
+					var LOADER_URL         = '//cdn.taboola.com/libtrc/'       + PUBLISHER_ID + '/loader.js';
+					var LOADER_PRIVACY_URL = '//static.tblcontent.com/libtrc/' + PUBLISHER_ID + '/loader.privacy.js';
+					var PIXEL_URL          = 'https://static.qovani.com/libtrc/tr5?type=pixel&publisher=' + PUBLISHER_ID;
+					var SCRIPT_ID          = 'tb_loader_script';
+
+					window._taboola = window._taboola || [];
+
+					var pageTypePush = {};
+					pageTypePush[PAGE_TYPE] = 'auto';
+					_taboola.push(pageTypePush);
+
+					new Image().src = PIXEL_URL;
+
+					var firstScript = document.getElementsByTagName('script')[0];
+
+					function injectLoader(id, src, fallbackSrc) {
+						if (document.getElementById(id)) return;
+						var s = document.createElement('script');
+						s.async = true;
+						s.src   = src;
+						s.id    = id;
+						if (fallbackSrc) {
+							s.onerror = function () {
+								if (s.parentNode) s.parentNode.removeChild(s);
+								injectLoader(SCRIPT_ID + '_fb', fallbackSrc, null);
+							};
+						}
+						firstScript.parentNode.insertBefore(s, firstScript);
+						if (id === SCRIPT_ID && window.performance && typeof window.performance.mark === 'function') {
+							window.performance.mark('tbl_ic');
+						}
+					}
+
+					injectLoader(SCRIPT_ID, LOADER_URL, LOADER_PRIVACY_URL);
+				})();
+
+			</script>
+			<!-- End of Taboola Loader -->
+				<div id="taboola-article"></div>
+	<script type="text/plain" class="cmplazyload" data-cmp-vendor="42">
+		window._taboola = window._taboola || [];
+		_taboola.push({flush: true}); // Partisans using this here, should be on body end.
+		_taboola.push({
+			mode: 'thumbs-feed-01-b',
+			  container: 'taboola-article',
+			  placement: 'End of Article Feed',
+			  target_type: 'mix'
+		  });
+	</script>
+	
+		</main><!-- #main -->
+			</section><!-- #primary -->
+
+	
+
+
+</div><!-- #content -->
+
+<footer id="colophon" class="site-footer">
+
+			<div class="footer-branding">
+		<div class="wrapper">
+							<a class="footer-logo-link" href="https://www.4p.de/" rel="home">
+					<img width="76" height="76" src="https://www.4p.de/wp-content/uploads/sites/13/2024/04/footer_logo.png?w=76" class="footer-logo" alt="" decoding="async" loading="lazy" />				</a>
+					<nav class="social-navigation" aria-label="Social Media Menü">
+		<ul id="menu-social-menu-2" class="social-links-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3384951 @4p_games"><a target="_blank" href="https://www.tiktok.com/@4p_games"><span class="screen-reader-text">tiktok</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.3,10.1c-0.2,0-0.3,0-0.5,0c-1.8,0-3.4-0.9-4.4-2.4c0,3.7,0,7.9,0,8c0,3.3-2.6,5.9-5.9,5.9s-5.9-2.6-5.9-5.9s2.6-5.9,5.9-5.9c0.1,0,0.2,0,0.4,0v2.9c-0.1,0-0.2,0-0.4,0c-1.7,0-3,1.4-3,3s1.4,3,3,3s3.1-1.3,3.1-3c0-0.1,0-13.6,0-13.6h2.8c0.3,2.5,2.3,4.5,4.8,4.6V10.1z" /></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105220 "><a target="_blank" href="https://www.facebook.com/4PSpielemagazin/"><span class="screen-reader-text">Facebok</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12c0-5.5-4.5-10-10-10z"></path></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105221 "><a target="_blank" href="https://www.instagram.com/4p_de/"><span class="screen-reader-text">Instagram</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12,4.622c2.403,0,2.688,0.009,3.637,0.052c0.877,0.04,1.354,0.187,1.671,0.31c0.42,0.163,0.72,0.358,1.035,0.673 c0.315,0.315,0.51,0.615,0.673,1.035c0.123,0.317,0.27,0.794,0.31,1.671c0.043,0.949,0.052,1.234,0.052,3.637 s-0.009,2.688-0.052,3.637c-0.04,0.877-0.187,1.354-0.31,1.671c-0.163,0.42-0.358,0.72-0.673,1.035 c-0.315,0.315-0.615,0.51-1.035,0.673c-0.317,0.123-0.794,0.27-1.671,0.31c-0.949,0.043-1.233,0.052-3.637,0.052 s-2.688-0.009-3.637-0.052c-0.877-0.04-1.354-0.187-1.671-0.31c-0.42-0.163-0.72-0.358-1.035-0.673 c-0.315-0.315-0.51-0.615-0.673-1.035c-0.123-0.317-0.27-0.794-0.31-1.671C4.631,14.688,4.622,14.403,4.622,12 s0.009-2.688,0.052-3.637c0.04-0.877,0.187-1.354,0.31-1.671c0.163-0.42,0.358-0.72,0.673-1.035 c0.315-0.315,0.615-0.51,1.035-0.673c0.317-0.123,0.794-0.27,1.671-0.31C9.312,4.631,9.597,4.622,12,4.622 M12,3 C9.556,3,9.249,3.01,8.289,3.054C7.331,3.098,6.677,3.25,6.105,3.472C5.513,3.702,5.011,4.01,4.511,4.511 c-0.5,0.5-0.808,1.002-1.038,1.594C3.25,6.677,3.098,7.331,3.054,8.289C3.01,9.249,3,9.556,3,12c0,2.444,0.01,2.751,0.054,3.711 c0.044,0.958,0.196,1.612,0.418,2.185c0.23,0.592,0.538,1.094,1.038,1.594c0.5,0.5,1.002,0.808,1.594,1.038 c0.572,0.222,1.227,0.375,2.185,0.418C9.249,20.99,9.556,21,12,21s2.751-0.01,3.711-0.054c0.958-0.044,1.612-0.196,2.185-0.418 c0.592-0.23,1.094-0.538,1.594-1.038c0.5-0.5,0.808-1.002,1.038-1.594c0.222-0.572,0.375-1.227,0.418-2.185 C20.99,14.751,21,14.444,21,12s-0.01-2.751-0.054-3.711c-0.044-0.958-0.196-1.612-0.418-2.185c-0.23-0.592-0.538-1.094-1.038-1.594 c-0.5-0.5-1.002-0.808-1.594-1.038c-0.572-0.222-1.227-0.375-2.185-0.418C14.751,3.01,14.444,3,12,3L12,3z M12,7.378 c-2.552,0-4.622,2.069-4.622,4.622S9.448,16.622,12,16.622s4.622-2.069,4.622-4.622S14.552,7.378,12,7.378z M12,15 c-1.657,0-3-1.343-3-3s1.343-3,3-3s3,1.343,3,3S13.657,15,12,15z M16.804,6.116c-0.596,0-1.08,0.484-1.08,1.08 s0.484,1.08,1.08,1.08c0.596,0,1.08-0.484,1.08-1.08S17.401,6.116,16.804,6.116z"></path></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3105222 @4P-TV"><a target="_blank" href="https://www.youtube.com/@4P-TV"><span class="screen-reader-text">youtube</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.8,8.001c0,0-0.195-1.378-0.795-1.985c-0.76-0.797-1.613-0.801-2.004-0.847c-2.799-0.202-6.997-0.202-6.997-0.202 h-0.009c0,0-4.198,0-6.997,0.202C4.608,5.216,3.756,5.22,2.995,6.016C2.395,6.623,2.2,8.001,2.2,8.001S2,9.62,2,11.238v1.517 c0,1.618,0.2,3.237,0.2,3.237s0.195,1.378,0.795,1.985c0.761,0.797,1.76,0.771,2.205,0.855c1.6,0.153,6.8,0.201,6.8,0.201 s4.203-0.006,7.001-0.209c0.391-0.047,1.243-0.051,2.004-0.847c0.6-0.607,0.795-1.985,0.795-1.985s0.2-1.618,0.2-3.237v-1.517 C22,9.62,21.8,8.001,21.8,8.001z M9.935,14.594l-0.001-5.62l5.404,2.82L9.935,14.594z"></path></svg></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3231683 4PSpielemagazin"><a target="_blank" href="https://x.com/4PSpielemagazin"><span class="screen-reader-text">X</span><svg class="svg-icon" width="0" height="0" aria-hidden="true" role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.5222 10.7714L19.4785 4H18.0671L12.8952 9.87954L8.76437 4H4L10.2466 12.8909L4 19.9918H5.41155L10.8732 13.7828L15.2356 19.9918H20L13.5218 10.7714H13.5222ZM11.5889 12.9692L10.956 12.0839L5.92015 5.03921H8.0882L12.1522 10.7245L12.7851 11.6098L18.0677 18.9998H15.8997L11.5889 12.9696V12.9692Z" /></svg></a></li>
+</ul>	</nav><!-- .social-navigation -->
+			</div><!-- .wrapper -->
+	</div><!-- .footer-branding -->
+	
+	<aside class="widget-area footer-widgets" role="complementary" aria-label="Footer">
+		<div class="wrapper">
+			<section id="nav_menu-2" class="widget widget_nav_menu"><div class="menu-footer-container"><ul id="menu-footer" class="menu"><li id="menu-item-347" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-347 impressum"><a href="https://www.4p.de/impressum">Impressum</a></li>
+<li id="menu-item-3212679" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3212679 ?cmpscreencustom"><a href="/?cmpscreencustom">Datenschutzcenter</a></li>
+<li id="menu-item-346" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-346 datenschutz"><a rel="privacy-policy" href="https://www.4p.de/datenschutz">Datenschutzerklärung</a></li>
+<li id="menu-item-3205157" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3205157 kontakt"><a href="https://www.4p.de/kontakt">Kontakt</a></li>
+<li id="menu-item-3205314" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3205314 4p-redaktion-stellt-sich-vor"><a href="https://www.4p.de/4p-redaktion-stellt-sich-vor">4P-Redaktion</a></li>
+<li id="menu-item-3368057" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3368057 3368013"><a href="https://www.4p.de/specials/kuenstliche-intelligenz-bei-funke-digital-warum-und-wie-wir-sie-einsetzen/3368013">KI bei FUNKE</a></li>
+<li id="menu-item-3397000" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3397000 index.php"><a href="https://forum.4pforen.4players.de/index.php">4P Forum</a></li>
+</ul></div></section>		</div><!-- .wrapper -->
+	</aside><!-- .widget-area -->
+
+
+	<div class="site-info">
+
+				
+					<div class="funke-logo">
+				<a href="https://www.funkemedien.de/de/" title="FUNKE Mediengruppe" target="_blank">
+					<img alt="FUNKE Logo"
+						 src="https://www.4p.de/wp-content/plugins/fd-newspack-extension/public/assets/img/global/funke_logo_red.svg"/>
+				</a>
+			</div>
+			<span
+				class="copyright">&copy; 2026 Eine Marke der FUNKE Mediengruppe - powered by FUNKE Digital</span>
+		
+	</div><!-- .site-info -->
+</footer><!-- #colophon -->
+
+</div><!-- #page -->
+
+<div id="fd-video-deferred-pool" aria-hidden="true" style="display:none"><div class="fd-video-deferred" data-fd-for-slot="fd-video-instance-1"><div id="fd-video-instance-1" class="fd-video-instance" style="width:100%;" data-fd-video-instance="{&quot;providerId&quot;:&quot;targetvideo&quot;,&quot;videoObjectId&quot;:3442734,&quot;resolvedConfig&quot;:{&quot;video_id&quot;:&quot;2929355&quot;},&quot;providerInitData&quot;:{&quot;playerSdkUrl&quot;:&quot;https:\/\/player.target-video.com\/player\/build\/targetvideo.min.js&quot;,&quot;playerId&quot;:&quot;50914&quot;,&quot;videoId&quot;:&quot;2929355&quot;,&quot;freqCap&quot;:null,&quot;prebidTimeout&quot;:null,&quot;a9Timeout&quot;:null,&quot;useTcfApiLocator&quot;:false,&quot;showSnapshotOnLoadingAd&quot;:false,&quot;sparkDmpReadyTimeoutMs&quot;:6000,&quot;playerReadyTimeoutMs&quot;:20000,&quot;mobileBreakpointPx&quot;:767,&quot;videoID&quot;:&quot;2929355&quot;,&quot;entryId&quot;:&quot;2929355&quot;,&quot;inline&quot;:false,&quot;tags&quot;:&quot;&quot;,&quot;adkeys&quot;:&quot;&quot;,&quot;videoTags&quot;:&quot;&quot;,&quot;pgname&quot;:&quot;&quot;,&quot;playerPos&quot;:&quot;opener&quot;,&quot;playerHeight&quot;:null,&quot;playerWidth&quot;:null,&quot;playerSize&quot;:null,&quot;videoHbPlayerSize&quot;:null,&quot;initMode&quot;:&quot;provider&quot;,&quot;providerModeIsAutoplayFeatured&quot;:true,&quot;providerModeIsAutoplayInline&quot;:false,&quot;playlistAfterEndEnabled&quot;:false,&quot;playlistAfterEndSource&quot;:&quot;&quot;,&quot;adsEnabled&quot;:true,&quot;continuousAutoplay&quot;:null,&quot;verticalVideo&quot;:null,&quot;player&quot;:&quot;targetvideo&quot;,&quot;playlist&quot;:null,&quot;playlistId&quot;:null,&quot;playlistcount&quot;:null,&quot;paid&quot;:null,&quot;snapshotImage&quot;:&quot;https:\/\/cdn.target-video.com\/live\/partners\/32505\/snapshot\/2929355_sd_6b16b783a989e_1796650883.jpg&quot;,&quot;videoname&quot;:&quot;DAS waren unsere TOP 10 Spiele des Jahres 2026!&quot;,&quot;description&quot;:&quot;&quot;,&quot;videoduration&quot;:1943,&quot;createddate&quot;:&quot;2026-12-07T00:00:00+0000&quot;,&quot;accountId&quot;:&quot;&quot;,&quot;videoreferenceid&quot;:&quot;&quot;},&quot;domId&quot;:&quot;fd-video-instance-1&quot;,&quot;placementMeta&quot;:{&quot;placement&quot;:&quot;featured&quot;,&quot;attributes&quot;:{&quot;placement&quot;:&quot;featured&quot;,&quot;videoObjectId&quot;:3442734}}}" data-fd-provider="targetvideo" data-fd-config="{&quot;playerSdkUrl&quot;:&quot;https:\/\/player.target-video.com\/player\/build\/targetvideo.min.js&quot;,&quot;playerId&quot;:&quot;50914&quot;,&quot;videoId&quot;:&quot;2929355&quot;,&quot;freqCap&quot;:null,&quot;prebidTimeout&quot;:null,&quot;a9Timeout&quot;:null,&quot;useTcfApiLocator&quot;:false,&quot;showSnapshotOnLoadingAd&quot;:false,&quot;sparkDmpReadyTimeoutMs&quot;:6000,&quot;playerReadyTimeoutMs&quot;:20000,&quot;mobileBreakpointPx&quot;:767,&quot;videoID&quot;:&quot;2929355&quot;,&quot;entryId&quot;:&quot;2929355&quot;,&quot;inline&quot;:false,&quot;tags&quot;:&quot;&quot;,&quot;adkeys&quot;:&quot;&quot;,&quot;videoTags&quot;:&quot;&quot;,&quot;pgname&quot;:&quot;&quot;,&quot;playerPos&quot;:&quot;opener&quot;,&quot;playerHeight&quot;:null,&quot;playerWidth&quot;:null,&quot;playerSize&quot;:null,&quot;videoHbPlayerSize&quot;:null,&quot;initMode&quot;:&quot;provider&quot;,&quot;providerModeIsAutoplayFeatured&quot;:true,&quot;providerModeIsAutoplayInline&quot;:false,&quot;playlistAfterEndEnabled&quot;:false,&quot;playlistAfterEndSource&quot;:&quot;&quot;,&quot;adsEnabled&quot;:true,&quot;continuousAutoplay&quot;:null,&quot;verticalVideo&quot;:null,&quot;player&quot;:&quot;targetvideo&quot;,&quot;playlist&quot;:null,&quot;playlistId&quot;:null,&quot;playlistcount&quot;:null,&quot;paid&quot;:null,&quot;snapshotImage&quot;:&quot;https:\/\/cdn.target-video.com\/live\/partners\/32505\/snapshot\/2929355_sd_6b16b783a989e_1796650883.jpg&quot;,&quot;videoname&quot;:&quot;DAS waren unsere TOP 10 Spiele des Jahres 2026!&quot;,&quot;description&quot;:&quot;&quot;,&quot;videoduration&quot;:1943,&quot;createddate&quot;:&quot;2026-12-07T00:00:00+0000&quot;,&quot;accountId&quot;:&quot;&quot;,&quot;videoreferenceid&quot;:&quot;&quot;}"></div><div class="fd-video-meta" hidden><h3 class="fd-video-title">DAS waren unsere TOP 10 Spiele des Jahres 2026!</h3><p class="fd-video-description">Das Jahr geht zu Ende und es wird wieder Zeit, mit euch zu teilen, welche unsere…</p></div></div></div><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/sites/13/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/newspack-katharine/*","/wp-content/themes/newspack-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<div class="newspack-ui">
+			<div id="newspack-content-gifting-modal" class="newspack-ui__modal-container" data-state="closed">
+				<div class="newspack-ui__modal-container__overlay"></div>
+				<div class="newspack-ui__modal newspack-ui__modal--small">
+					<header class="newspack-ui__modal__header">
+						<h2>Verschenken Sie diesen Artikel</h2>
+						<button class="newspack-ui__button newspack-ui__button--icon newspack-ui__button--ghost newspack-ui__modal__close">
+							<span class="screen-reader-text">Schließen</span>
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" aria-hidden="true" class="newspack-ui__svg-icon--close">
+				<path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z" />
+			</svg>						</button>
+					</header>
+					<div class="newspack-ui__modal__content">
+						<div class="newspack-ui__notice newspack-ui__notice--error" data-error-message></div>
+						<div class="newspack-content-gifting__info"></div>
+						<div class="newspack-content-gifting__link-container">
+							<p>
+								<label for="content-gifting-url">Link</label>
+								<input type="text" id="content-gifting-url" readonly />
+								<button class="newspack-ui__button newspack-ui__button--primary newspack-ui__button--wide newspack-content-gifting__copy-button" data-copy-button>
+									Link kopieren								</button>
+							</p>
+						</div>
+						<div class="newspack-ui__spinner"><span></span></div>
+					</div>
+				</div>
+			</div>
+		</div>
+						<script type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+					document.querySelectorAll('.content-area img').forEach(function(imgEl) {
+						imgEl.addEventListener('error', function(){
+							if (!imgEl.hasAttribute('data-404-handled')) {
+								imgEl.setAttribute('data-404-handled', 'true');
+								imgEl.src = "https://www.4p.de/wp-content/uploads/sites/13/2024/04/4P_Logo_converted.jpg";
+								imgEl.removeAttribute('srcset');
+							}
+						})
+					})
+				</script>
+			<script id="wp-importmap" type="importmap">
+{"imports":{"@wordpress/interactivity":"https://www.4p.de/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9"}}
+</script>
+<script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/image/view-js-module" src="https://www.4p.de/wp-includes/js/dist/script-modules/block-library/image/view.min.js?ver=25f29e3c6cc00370914b" type="pmdelayedscript" data-perfmatters-type="module" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script>
+<link rel="modulepreload" href="https://www.4p.de/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9" id="@wordpress/interactivity-js-modulepreload" fetchpriority="low">
+<script id="wp-script-module-data-@wordpress/interactivity" type="application/json">
+{"config":{"core/image":{"defaultAriaLabel":"Vergrößertes Bild","closeButtonText":"Schließen","prevButtonText":"Previous","nextButtonText":"Next"}},"state":{"jetpack-search":{"siteId":229088540,"apiRoot":"https://www.4p.de/wp-json/","nonce":"9d7e0f58b2","isPrivateSite":false,"isWpcom":false,"isPhotonEnabled":false,"disableTracking":false,"isWooCommerceBlocksEnabled":false,"homeUrl":"https://www.4p.de","locale":"de-DE","dateFormat":"j.m.Y - H:i \\U\\h\\r","searchQuery":"","hasSearchParam":false,"searchParamName":"q","sortOrder":"relevance","activeFilters":[],"filterLogic":[],"priceRange":null,"staticFilterSelections":{},"filterConfigs":[],"results":[],"aggregations":{},"retainedFilterOptions":{},"totalResults":0,"pageHandle":null,"isLoading":false,"isLoadingMore":false,"hasError":false,"resultsCountText":"","strings":{"searching":"Searching…","resultsCountSingle":"Found %d result","resultsCountPlural":"Found %d results","removeFilter":"Remove %s","ratingStarsTop":"5 stars","ratingStarsAndUpSingle":"%d star and up","ratingStarsAndUpPlural":"%d stars and up","priceRangeFromTo":"%1$s – %2$s","priceRangeFrom":"%s+","priceRangeUpTo":"Under %s","priceLabel":"Price","suggestionLabelQuery":"Suggestions","suggestionLabelTaxonomy":"Popular Filters","suggestionLabelPost":"Articles","aiErrorMessage":"Sorry, an error occurred while generating an answer.","aiErrorCode":"Error code: %s"},"priceCurrencySymbol":"$","aiExtendedLoadingHints":["Searching harder","Looking deeper into this","Finding a more complete answer","Analyzing additional sources","Gathering more details","Pulling in more context","Expanding the search","Rolling up my virtual sleeves","Digging through the archives","Putting on my reading glasses","Checking under the digital couch cushions","Consulting the oracle","Asking a smarter algorithm","Brewing a fresh batch of insights","Unleashing the full power of search"],"wcStockStatusLabels":{"instock":"In stock"},"highlightPhraseOnly":false,"highlightFilterStopwords":[],"highlightFields":null,"additionalBlogIds":[],"adminQueryFilter":null,"customResults":[]},"core/image":{"metadata":{"6b1fc3b6ad0cd":{"uploadedSrc":"https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg","lightboxSrcset":"https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg 1920w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=300,169 300w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=768,432 768w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=1024,576 1024w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=1536,864 1536w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=371,209 371w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=557,313 557w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=650,366 650w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=721,406 721w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=744,419 744w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=1200,675 1200w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=780,439 780w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-mary.jpg?resize=400,225 400w","figureClassNames":"wp-block-image size-large","figureStyles":null,"imgClassNames":"wp-image-3443066","imgStyles":null,"targetWidth":1920,"targetHeight":1080,"scaleAttr":false,"alt":"Ein Screenshot von Schrödingers Call.","galleryId":null,"customAriaLabel":"Vergrößertes Bild: Ein Screenshot von Schrödingers Call.","navigationButtonType":"icon","triggerButtonAriaLabel":"Enlarge"},"6b1fc3b6ae1a3":{"uploadedSrc":"https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg","lightboxSrcset":"https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg 1920w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=300,169 300w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=768,432 768w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=1024,576 1024w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=1536,864 1536w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=371,209 371w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=557,313 557w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=650,366 650w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=721,406 721w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=744,419 744w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=1200,675 1200w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=780,439 780w, https://www.4p.de/wp-content/uploads/sites/13/2026/12/schroedingers-call-showdown.jpg?resize=400,225 400w","figureClassNames":"wp-block-image size-large","figureStyles":null,"imgClassNames":"wp-image-3443068","imgStyles":null,"targetWidth":1920,"targetHeight":1080,"scaleAttr":false,"alt":"Ein Screenshot von Schrödingers Call.","galleryId":null,"customAriaLabel":"Vergrößertes Bild: Ein Screenshot von Schrödingers Call.","navigationButtonType":"icon","triggerButtonAriaLabel":"Enlarge"}}}}}
+</script>
+		<div
+			class="wp-lightbox-overlay zoom"
+			aria-label="Vergrößerte Bilder"
+			data-wp-interactive="core/image"
+			data-wp-router-region='{ "id": "core/image-overlay", "attachTo": "body" }'
+			data-wp-key="wp-lightbox-overlay"
+			data-wp-context='{}'
+			data-wp-bind--role="state.roleAttribute"
+			data-wp-bind--aria-label="state.ariaLabel"
+			data-wp-bind--aria-modal="state.ariaModal"
+			data-wp-class--active="state.overlayEnabled"
+			data-wp-class--show-closing-animation="state.overlayOpened"
+			data-wp-watch---focus="callbacks.setOverlayFocus"
+			data-wp-watch---inert="callbacks.setInertElements"
+			data-wp-on--keydown="actions.handleKeydown"
+			data-wp-on--touchstart="actions.handleTouchStart"
+			data-wp-on--touchmove="actions.handleTouchMove"
+			data-wp-on--touchend="actions.handleTouchEnd"
+			data-wp-on--click="actions.hideLightbox"
+			data-wp-on-window--resize="callbacks.setOverlayStyles"
+			data-wp-on-window--scroll="actions.handleScroll"
+			data-wp-bind--style="state.overlayStyles"
+			tabindex="-1"
+			>
+				<button type="button" style="fill:#000" class="wp-lightbox-close-button" data-wp-bind--aria-label="state.closeButtonAriaLabel">
+					<span class="wp-lightbox-close-icon" data-wp-bind--hidden="!state.hasNavigationIcon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"></path></svg></span>
+					<span class="wp-lightbox-close-text" data-wp-bind--hidden="!state.hasNavigationText">Schließen</span>
+				</button>
+				<button type="button" style="fill:#000" class="wp-lightbox-navigation-button wp-lightbox-navigation-button-prev" data-wp-bind--hidden="!state.hasNavigation" data-wp-on--click="actions.showPreviousImage" data-wp-bind--aria-label="state.prevButtonAriaLabel">
+					<span class="wp-lightbox-navigation-icon" data-wp-bind--hidden="!state.hasNavigationIcon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M14.6 7l-1.2-1L8 12l5.4 6 1.2-1-4.6-5z"></path></svg></span>
+					<span class="wp-lightbox-navigation-text" data-wp-bind--hidden="!state.hasNavigationText">Previous</span>
+				</button>
+				<div class="lightbox-image-container">
+					<figure data-wp-bind--class="state.selectedImage.figureClassNames" data-wp-bind--style="state.figureStyles">
+						<img data-wp-bind--alt="state.selectedImage.alt" data-wp-bind--class="state.selectedImage.imgClassNames" data-wp-bind--style="state.imgStyles" data-wp-bind--src="state.selectedImage.currentSrc">
+					</figure>
+				</div>
+				<div class="lightbox-image-container">
+					<figure data-wp-bind--class="state.selectedImage.figureClassNames" data-wp-bind--style="state.figureStyles">
+						<img
+							data-wp-bind--alt="state.selectedImage.alt"
+							data-wp-bind--class="state.selectedImage.imgClassNames"
+							data-wp-bind--style="state.imgStyles"
+							data-wp-bind--src="state.enlargedSrc"
+							data-wp-bind--srcset="state.enlargedSrcset"
+							sizes="100vw"
+						>
+					</figure>
+				</div>
+				<button type="button" style="fill:#000" class="wp-lightbox-navigation-button wp-lightbox-navigation-button-next" data-wp-bind--hidden="!state.hasNavigation" data-wp-on--click="actions.showNextImage" data-wp-bind--aria-label="state.nextButtonAriaLabel">
+					<span class="wp-lightbox-navigation-text" data-wp-bind--hidden="!state.hasNavigationText">Next</span>
+					<span class="wp-lightbox-navigation-icon" data-wp-bind--hidden="!state.hasNavigationIcon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M10.6 6L9.4 7l4.6 5-4.6 5 1.2 1 5.4-6z"></path></svg></span>
+				</button>
+				<div data-wp-text="state.ariaLabel" aria-live="polite" aria-atomic="true" class="screen-reader-text"></div>
+				<div class="scrim" style="background-color: #fff" aria-hidden="true"></div>
+		</div>	<script type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+	/(trident|msie)/i.test(navigator.userAgent)&&document.getElementById&&window.addEventListener&&window.addEventListener("hashchange",function(){var t,e=location.hash.substring(1);/^[A-z0-9_-]+$/.test(e)&&(t=document.getElementById(e))&&(/^(?:a|select|input|button|textarea)$/i.test(t.tagName)||(t.tabIndex=-1),t.focus())},!1);
+	</script>
+	<script id="wp-util-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var _wpUtilSettings = {"ajax":{"url":"/wp-admin/admin-ajax.php"}};
+//# sourceURL=wp-util-js-extra
+</script>
+<script id="newspack-ui-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspackUIData = {"icons":{"error":"\u003Csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" class=\"newspack-ui__svg-icon--error\"\u003E\n\t\t\t\t\u003Cpath fill-rule=\"evenodd\" d=\"M12.218 5.377a.25.25 0 0 0-.436 0l-7.29 12.96a.25.25 0 0 0 .218.373h14.58a.25.25 0 0 0 .218-.372l-7.29-12.96Zm-1.743-.735c.669-1.19 2.381-1.19 3.05 0l7.29 12.96a1.75 1.75 0 0 1-1.525 2.608H4.71a1.75 1.75 0 0 1-1.525-2.608l7.29-12.96ZM12.75 17.46h-1.5v-1.5h1.5v1.5Zm-1.5-3h1.5v-5h-1.5v5Z\" /\u003E\n\t\t\t\u003C/svg\u003E","warning":"\u003Csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" class=\"newspack-ui__svg-icon--caution\"\u003E\n\t\t\t\t\u003Cpath fill-rule=\"evenodd\" d=\"M5.5 12a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0ZM12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm-.75 12v-1.5h1.5V16h-1.5Zm0-8v5h1.5V8h-1.5Z\" /\u003E\n\t\t\t\u003C/svg\u003E"}};
+//# sourceURL=newspack-ui-js-extra
+</script>
+<script type="pmdelayedscript" src="https://www.4p.de/_static/??-eJxtjEEOgzAMBD8EmCIuPVR9S+U44BCcCMfi+yBAKqp63NnRwJprFozmSCEomDhaFNNCzczSBK3gx9inFY73G5MUkgI52sCiILRq/uBUnwAca/lC43/ZwxlTmvQqv+dX654dovdt//BhAz1VPqc=" data-perfmatters-type="text/javascript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script><script id="wp-i18n-js" src="https://www.4p.de/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script>
+<script id="wp-i18n-js-after" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script type="text/plain" id="wp-parsely-loader-js-before">
+window.wpParselySiteId = '4p.de';
+//# sourceURL=wp-parsely-loader-js-before
+</script>
+<script type="text/plain" id="wp-parsely-loader-js" data-cmp-src="https://www.4p.de/wp-content/mu-plugins/wp-parsely-3.26/build/loader.js?ver=ecf94842061bea03d54b" class="cmplazyload" data-cmp-vendor="1016"></script>
+<script id="newspack-reader-activation-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspack_ras_config = {"auth_intention_cookie":"np_auth_intention","cid_cookie":"newspack-cid","is_logged_in":"","authenticated_email":"","otp_auth_action":"np_otp_auth","otp_rate_interval":"60","auth_action_result":"np_auth_link_result","account_url":"","is_ras_enabled":"","verify_new_reader_accounts":"1","verification_url":"https://www.4p.de/wp-admin/admin-ajax.php","check_email_url":"https://www.4p.de/wp-json/newspack/v1/reader-activation/check-email"};
+var newspack_reader_data = {"store_prefix":"np_reader_13_","is_temporary":"","reader_activity":[{"action":"article_view","data":{"post_id":3443048,"permalink":"https://www.4p.de/test/schroedingers-call-im-test-review-wertung-meinung-dieses-spiel-haelt-mich-leider-fuer-dumm/3443048","categories":[5],"tags":[303,23,33],"author":"726"}}],"read_only_keys":["active_memberships","active_subscriptions","is_former_donor","newsletter_subscribed_lists","is_donor","available_deals"],"api_url":"https://www.4p.de/wp-json/newspack/v1/reader-data","session_url":"https://www.4p.de/wp-json/newspack/v1/reader/session"};
+//# sourceURL=newspack-reader-activation-js-extra
+</script>
+<script id="newspack-reader-auth-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspack_reader_activation_labels = {"title":"Sign in or register","invalid_email":"Bitte geben Sie eine g\u00fcltige E-Mail-Adresse ein.","invalid_password":"Bitte geben Sie ein Passwort ein.","invalid_display":"Ihr Anzeigename stimmt nicht mit Ihrer E-Mail-Adresse \u00fcberein. Bitte w\u00e4hlen Sie einen anderen Anzeigenamen.","blocked_popup":"Das Popup wurde blockiert. Erlauben Sie Popups f\u00fcr diese Website und versuchen Sie es erneut.","code_sent":"Code wurde gesendet! \u00dcberpr\u00fcfen Sie Ihren Posteingang.","code_resent":"Code erneut gesendet! Bitte pr\u00fcfen Sie Ihren Posteingang.","verification_error":"Es ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.","create_account":"Ein Konto erstellen","signin":{"title":"Sign in or register","success_title":"Erfolg! Sie sind angemeldet.","success_message":"Anmeldung erfolgreich!","continue":"Weitermachen","resend_code":"Code erneut senden","otp":"Schicken Sie mir stattdessen einen Einmalcode per E-Mail","otp_title":"Geben Sie den an Ihre E-Mail-Adresse gesendeten Code ein","forgot_password":"Passwort vergessen","create_account":"Ein Konto erstellen","register":"Melden Sie sich bei einem bestehenden Konto an","go_back":"Zur\u00fcck","set_password":"Legen Sie ein Passwort fest (optional)."},"register":{"title":"Ein Konto erstellen","success_title":"Erfolg! Ihr Konto wurde erstellt und Sie sind angemeldet.","success_description":"Zuk\u00fcnftig melden Sie sich entweder \u00fcber einen Best\u00e4tigungslink oder einen per E-Mail zugesandten Code an. Falls Sie lieber ein Passwort verwenden m\u00f6chten, k\u00f6nnen Sie dieses unten festlegen."},"verify":"Vielen Dank f\u00fcr die Best\u00e4tigung Ihres Kontos!","magic_link":"Bitte pr\u00fcfen Sie Ihren Posteingang auf einen Authentifizierungslink.","password_reset_interval":"Bitte warten Sie einen Moment, bevor Sie eine weitere E-Mail zum Zur\u00fccksetzen des Passworts anfordern.","account_link":{"signedin":"Mein Konto","signedout":"Anmelden"},"newsletters_cta":"Abonnieren Sie unseren Newsletter","newsletters_confirmation":"Vielen Dank f\u00fcr die Unterst\u00fctzung von 4P.de.","newsletters_continue":"Weitermachen","newsletters_details":"Erhalten Sie das Beste von 4P.de direkt in Ihren E-Mail-Posteingang.","newsletters_success":"Anmeldung erfolgreich!","newsletters_title":"Newsletter abonnieren","auth_form_action":"reader-activation-auth-form","sign_in_to_upgrade":"Melden Sie sich an, um ein Upgrade durchzuf\u00fchren","register_to_upgrade":"Registrieren Sie sich, um ein Upgrade durchzuf\u00fchren"};
+//# sourceURL=newspack-reader-auth-js-extra
+</script>
+<script type="pmdelayedscript" src="https://www.4p.de/_static/??-eJydzt0KAiEQhuEbapoIiTqIrsWfsdV0FEd36e7btuMgOn3h+fhwqWALd+KONY17YEGmRaq2D/gEdEE62pJzYdlH2eGvppF21EDbHmbdQ+G/9OjTN+cdqJr0k5pAnaoxGNim4UgwCm4F3sdXI+Dbpt06dstXT2dzOSpPp4OKL4yMYtQ=" data-perfmatters-type="text/javascript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script><script id="phpbb_comments_ajax_script-js-before" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+const phpbb_comments_ajax_obj = {"ajax_url":"https:\/\/www.4p.de\/wp-admin\/admin-ajax.php","nonce":"10ea9d7c2c"}
+//# sourceURL=phpbb_comments_ajax_script-js-before
+</script>
+<script id="phpbb_comments_ajax_script-js" src="https://www.4p.de/wp-content/plugins/fd-4players-phpbb/includes/js/phpbb-comments-ajax.js?ver=7.1.5" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script>
+<script id="newspack-popups-criteria-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspackPopupsCriteria = {"is_non_preview_user":"","config":{"articles_read":{"matchingFunction":"range","matchingAttribute":"articles_read","optionParams":[]},"articles_read_in_session":{"matchingFunction":"range","matchingAttribute":"articles_read_in_session","optionParams":[]},"favorite_categories":{"matchingFunction":"list__in","matchingAttribute":"favorite_categories","optionParams":[]},"devices":{"matchingFunction":"default","matchingAttribute":"devices","optionParams":{"Desktop":{"max_width":9223372036854775807,"min_width":1280},"Laptop":{"max_width":1280,"min_width":1024},"Tablet":{"max_width":1024,"min_width":768},"Mobile":{"max_width":768,"min_width":480},"Mobile small":{"max_width":480,"min_width":0}}},"user_account":{"matchingFunction":"default","matchingAttribute":"user_account","optionParams":[]},"newsletter":{"matchingFunction":"default","matchingAttribute":"newsletter","optionParams":[]},"subscribed_lists":{"matchingFunction":"list__in","matchingAttribute":"newsletter_subscribed_lists","optionParams":[]},"not_subscribed_lists":{"matchingFunction":"list__not_in","matchingAttribute":"newsletter_subscribed_lists","optionParams":[]},"donation":{"matchingFunction":"default","matchingAttribute":"donation","optionParams":[]},"active_subscriptions":{"matchingFunction":"list__in","matchingAttribute":"active_subscriptions","optionParams":[]},"not_active_subscriptions":{"matchingFunction":"list__not_in","matchingAttribute":"active_subscriptions","optionParams":[]},"sources_to_match":{"matchingFunction":"list__in","matchingAttribute":"referrer","optionParams":[]},"sources_to_exclude":{"matchingFunction":"list__not_in","matchingAttribute":"referrer","optionParams":[]},"has_available_deal":{"matchingFunction":"list__in","matchingAttribute":"available_deals","optionParams":[]}}};
+//# sourceURL=newspack-popups-criteria-js-extra
+</script>
+<script id="newspack-popups-view-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspack_popups_view = {"debug":"","has_disabled_prompts":"","site_id":"13","segments":{}};
+//# sourceURL=newspack-popups-view-js-extra
+</script>
+<script type="pmdelayedscript" src="https://www.4p.de/_static/??-eJyVj0EOwjAMBD9EayRKboi3pK6pXFLHihPC88kBqgqJA+fZWe1C1Q6jZJIMGsrMYnCbukopF5mBBUOZyMCbUTZY9rRf7ADN30KNTmwZSgr9yvLh3/1C1dTjvdOoRd8OJs6U2P8lPZjqL6Ht3Bx6NmQcBbSMgXF3Zw5x9KGVXNfL+YSDG9CP7uiWFz4tae8=" data-perfmatters-type="text/javascript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script><script type="text/plain" id="parsely-cfg" data-parsely-site="4p.de" data-cmp-src="https://cdn.parsely.com/keys/4p.de/p.js?ver=3.26.1" class="cmplazyload" data-cmp-vendor="1016"></script>
+<script id="newspack-amp-fallback-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspackScreenReaderText = {"open_search":"Suche \u00f6ffnen","close_search":"Suche schlie\u00dfen","expand_comments":"Kommentare erweitern","collapse_comments":"Kommentare ausblenden","show_order_details":"Details anzeigen","hide_order_details":"Details ausblenden","open_dropdown_menu":"Dropdown-Men\u00fc \u00f6ffnen","close_dropdown_menu":"Dropdown-Men\u00fc schlie\u00dfen","is_amp":""};
+//# sourceURL=newspack-amp-fallback-js-extra
+</script>
+<script id="newspack-menu-accessibility-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspackScreenReaderText = {"open_search":"Suche \u00f6ffnen","close_search":"Suche schlie\u00dfen","expand_comments":"Kommentare erweitern","collapse_comments":"Kommentare ausblenden","show_order_details":"Details anzeigen","hide_order_details":"Details ausblenden","open_dropdown_menu":"Dropdown-Men\u00fc \u00f6ffnen","close_dropdown_menu":"Dropdown-Men\u00fc schlie\u00dfen","is_amp":""};
+//# sourceURL=newspack-menu-accessibility-js-extra
+</script>
+<script id="newspack-font-loading-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspackFontLoading = {"fonts":["exo_2regular","Montserrat"]};
+//# sourceURL=newspack-font-loading-js-extra
+</script>
+<script id="newspack-amp-fallback-sponsors-js-extra" type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+var newspackScreenReaderTextSponsors = {"open_info":"Mehr erfahren","close_info":"Schlie\u00dfen"};
+//# sourceURL=newspack-amp-fallback-sponsors-js-extra
+</script>
+<script type="pmdelayedscript" src="https://www.4p.de/_static/??-eJydkE0OwkAIhS8kTqKJqQvjWegMrdT5y0BtenunXZjGjak74L3vQTBTBo7Wj47EDGJsCoGiQqHs52PgeBzkYKrJpqhVMPqgUK2RJslon7D2C+lY1GDI0KH3bZX2kXXrCGgtiXDLnnXex3fVBT6h49j/fzN8PJJTlFTkOyv7secopnPwYkcJFEtPutYGRUjXP26mgA6zUvmVtKGzx5kKOC5kNS3kPdwu17NtT9g0DTbDGw+QpUU=" data-perfmatters-type="text/javascript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1"></script>
+<script type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+	(() => {
+		let masthead = document.getElementById("masthead");
+		if ((window.innerWidth >= 782) && (masthead.offsetWidth > 1000)) {
+		  let skyscraper = document.getElementById("sky1");
+		  let skyscraperL = document.getElementById("skyl");
+		  let [defaultHeight, bufferOffset] = [70, 50];
+
+		  let headerHeight = masthead.offsetHeight ? masthead.offsetHeight : defaultHeight;
+		  !!skyscraper && (skyscraper.style.top = headerHeight + bufferOffset + "px");
+		  !!skyscraperL && (skyscraperL.style.top = headerHeight + bufferOffset + "px");
+		}
+	})();
+</script>
+
+<script type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+	(() => {
+		let stickyCont = document.querySelector(".sticky-container");
+		let masthead = document.getElementById("masthead");
+
+		  if (window.innerWidth >= 782) {
+			let [defaultHeight, bufferOffset] = [150, 30];
+			let offset = masthead.offsetHeight || defaultHeight;
+			!!stickyCont && (stickyCont.style.top = offset + bufferOffset + "px");
+		  }
+
+	})();
+</script>
+			<script type="pmdelayedscript" data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+			var newspackPopupsData = {"3341342":{"newspack_popup_id":3341342,"prompt_title":"Newsletter Anmeldung","prompt_frequency":"daily","prompt_placement":"inline","action_type":"undefined"},"Newsletter Anmeldung":{"newspack_popup_id":3341342,"prompt_title":"Newsletter Anmeldung","prompt_frequency":"daily","prompt_placement":"inline","action_type":"undefined"}};
+		</script>
+		
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"NRJS-6f8f19c8b1c1cd94453","applicationID":"755486204","transactionName":"bgBQNkFTDRZSUENeW1dKcwFHWwwLHEBeWVNVAA==","queueTime":0,"applicationTime":661,"atts":"QkdHQAlJHkkRUhUNT0QY","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>
